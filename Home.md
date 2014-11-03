@@ -5,7 +5,7 @@ Denne modulen implementerer en webtjeneste som implementerer BEST/EDU grensesnit
 
 For å teste komponenten lokalt kan man kjør den i Jetty;
 
-> mvn jetty:run
+> mvn install jetty:run
 
 Tjenesten blir da gjort tilgjengelig på følgende URL http://localhost:9090/knutepunkt/noarkExchange
 
