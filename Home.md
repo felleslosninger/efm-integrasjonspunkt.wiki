@@ -9,6 +9,13 @@ For å teste komponenten lokalt kan man kjør den i Jetty;
 
 Tjenesten blir da gjort tilgjengelig på følgende URL [http://localhost:9090/knutepunkt/noarkExchange](http://localhost:9090/knutepunkt/noarkExchange)
 
+##Heroku deployment
+
+Du må være "collaborator" på heroku-applikasjonen "http://muv-knutepunkt.herokuapp.com/" for å kunne gjøre en push.
+Fordi applikasjonen ikke ligger på rotnivå i repository må man gjøre et lite trix for å pushe til Heroku. Man må stå i repositpory rot, og kjøre denne git kommandoen. 
+
+ `git push heroku `git subtree split --prefix praktiskprove master`:master --force`
+
 
 
 
