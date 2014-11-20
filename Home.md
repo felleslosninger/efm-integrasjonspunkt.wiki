@@ -9,8 +9,6 @@ For å teste komponenten lokalt kan man kjør den i Jetty;
 
 Tjenesten blir da gjort tilgjengelig på følgende URL [http://localhost:9090/knutepunkt/noarkExchange](http://localhost:9090/knutepunkt/noarkExchange)
 
-Knutepunktet eksponerer to grenesnitt
-
 ### Norak Exchange BEST/EDU grensesnitt mot P360 moduler
 http://muv-knutepunkt.herokuapp.com/noarkExchange
 
@@ -20,11 +18,12 @@ http://muv-knutepunkt.herokuapp.com/api/eventLog/
 GET operasjon
 http://muv-knutepunkt.herokuapp.com/api/eventLog/event?since=0
 
-Since er dato i Java System.currentTimeMillis() -format og angir den eldste hendelsen man vil hente. Bruker man 0 får man alle. 
+Since er dato i Java System.currentTimeMillis() -format og angir den eldste hendelsen man vil hente. Bruker man 0 får man alle. Opsjonell parameter, default =0. 
 
-POST operasjon
+POST operasjon skriver til loggen
 http://muv-knutepunkt.herokuapp.com/api/eventLog/event
 
+Eksempel request
 `{`
   `"uuid": "d146db30-7094-11e4-9803-0800200c9a66",`
   `"sender": "111111111", `
