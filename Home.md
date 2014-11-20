@@ -9,14 +9,12 @@ For å teste komponenten lokalt kan man kjør den i Jetty;
 
 Tjenesten blir da gjort tilgjengelig på følgende URL [http://localhost:9090/knutepunkt/noarkExchange](http://localhost:9090/knutepunkt/noarkExchange)
 
-###Heroku / Skymiljø
-
 Knutepunktet eksponerer to grenesnitt
 
 ### Norak Exchange BEST/EDU grensesnitt mot P360 moduler
 http://muv-knutepunkt.herokuapp.com/noarkExchange
 
-## Et REST grenesnitt mot hendelsesloggen
+### Et REST grenesnitt mot hendelsesloggen
 http://muv-knutepunkt.herokuapp.com/api/eventLog/
 
 GET operasjon
