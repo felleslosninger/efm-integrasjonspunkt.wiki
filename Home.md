@@ -9,7 +9,35 @@ For å teste komponenten lokalt kan man kjør den i Jetty;
 
 Tjenesten blir da gjort tilgjengelig på følgende URL [http://localhost:9090/knutepunkt/noarkExchange](http://localhost:9090/knutepunkt/noarkExchange)
 
-##Heroku deployment
+#Heroku / Skymiljø
+
+Knutepunktet eksponerer to grenesnitt
+
+## Norak Exchange BEST/EDU grensesnitt mot P360 moduler
+http://muv-knutepunkt.herokuapp.com/noarkExchange
+
+## Et REST grenesnitt mot hendelsesloggen
+http://muv-knutepunkt.herokuapp.com/api/eventLog/
+
+GET operasjon
+http://muv-knutepunkt.herokuapp.com/api/eventLog/event?since=0
+
+Since er dato i Java System.currentTimeMillis() -format og angir den eldste hendelsen man vil hente. Bruker man 0 får man alle. 
+
+POST operasjon
+http://muv-knutepunkt.herokuapp.com/api/eventLog/event
+
+`{`
+  `"uuid": "d146db30-7094-11e4-9803-0800200c9a66",`
+  `"sender": "111111111", `
+  `"receiver": "2222222", `
+  `"timeStamp": "0", `
+  `"processState": "AAPNINGS_KVITTERING_SENT"`
+  
+`}`
+
+
+## Hvordan pushe til Heroku?
 
 Du må være "collaborator" på heroku-applikasjonen "http://muv-knutepunkt.herokuapp.com/" for å kunne gjøre en push.
 Fordi applikasjonen ikke ligger på rotnivå i repository må man gjøre et lite trix for å pushe til Heroku. Man må stå i repositpory rot, og kjøre denne git kommandoen. 
