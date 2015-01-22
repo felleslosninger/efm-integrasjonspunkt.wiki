@@ -1,19 +1,12 @@
 #moduler
 
 ##Knutepunkt
-Denne modulen implementerer en webtjeneste som implementerer BEST/EDU grensesnittet. Komponenten har to funksjoner
+Denne modulen implementerer en webtjeneste som implementerer BEST/EDU grensesnittet. Komponenten har to funksjoner. og eksponerer en web-tjeneste med to endepunkter
 
-- Motta meldinger, på standardisert format, for videre arkivering i saksbehandlingsystem
-- Ta imot meldinger fra saksbehandlingsystem og videreformidle til transportlaget 
-
-Komponenten eksponerer en web-tjeneste med to endepunkter
-
-http://localhost:9090/knutepunkt/noarkExchange
-
-
+- Motta meldinger, på standardisert format, for videre arkivering i saksbehandlingsystem (`{host}/receive`)
+- Ta imot meldinger fra saksbehandlingsystem og videreformidle til transportlaget (`{host}/noarkExchange` )
 
 Implementasjonen er basert på JAX-WS versjon 2.2 som er en del av Java EE7. Prosjektet bygger en app-server agnostisk WAR fil som står på egne ben. I prosjektet har vi kjørt en instans av knutepunktet på skytjenesten Heroku. 
-
 
 
 For å teste komponenten lokalt kan man kjør den i Jetty;
