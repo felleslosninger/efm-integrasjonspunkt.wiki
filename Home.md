@@ -1,7 +1,20 @@
 #moduler
 
 ##Knutepunkt
-Denne modulen implementerer en webtjeneste som implementerer BEST/EDU grensesnittet. Implementasjonen er basert på JAX-WS versjon 2.2 som er en del av Java EE7. Prosjektet bygger en app-server agnostisk WAR fil som står på egne ben. 
+Denne modulen implementerer en webtjeneste som implementerer BEST/EDU grensesnittet. Komponenten har to funksjoner
+
+- Motta meldinger, på standardisert format, for videre arkivering i saksbehandlingsystem
+- Ta imot meldinger fra saksbehandlingsystem og videreformidle til transportlaget 
+
+Komponenten eksponerer en web-tjeneste med to endepunkter
+
+http://localhost:9090/knutepunkt/noarkExchange
+
+
+
+Implementasjonen er basert på JAX-WS versjon 2.2 som er en del av Java EE7. Prosjektet bygger en app-server agnostisk WAR fil som står på egne ben. I prosjektet har vi kjørt en instans av knutepunktet på skytjenesten Heroku. 
+
+
 
 For å teste komponenten lokalt kan man kjør den i Jetty;
 
@@ -13,6 +26,7 @@ Tjenesten blir da gjort tilgjengelig på følgende URL [http://localhost:9090/kn
 http://muv-knutepunkt.herokuapp.com/noarkExchange
 
 ### Et REST grenesnitt mot hendelsesloggen
+Knutepunktet loggfører viktige hendelser, og disse gjøres tilgjengelig via et REST grensesnitt.
 http://muv-knutepunkt.herokuapp.com/api/eventLog/
 
 GET operasjon
@@ -33,7 +47,6 @@ Eksempel request
   
 `}`
 
-
 ## Hvordan pushe til Heroku?
 
 Du må være "collaborator" på heroku-applikasjonen "http://muv-knutepunkt.herokuapp.com/" for å kunne gjøre en push.
@@ -41,8 +54,13 @@ Fordi applikasjonen ikke ligger på rotnivå i repository må man gjøre et lite
 
  `git push heroku `git subtree split --prefix praktiskprove master`:master --force`
 
+## konfigurasjon
+Knutepunktet har en konfigurasjonsfil 
 
+`knutepunkt.proeprties`
+noarksystem.endpointURL=http://muv-saksbehandling.herokuapp.com/noarkExchange
 
+Denne brukes 
 
 
 
