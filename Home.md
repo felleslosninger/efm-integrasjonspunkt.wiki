@@ -40,7 +40,7 @@ Fordi applikasjonen ikke ligger på rotnivå i repository må man gjøre et lite
 
  `git push heroku `git subtree split --prefix praktiskprove master`:master --force`
 
-## konfigurasjon
+## Konfigurasjon
 Integrasjonspunktet har en konfigurasjonsfil som brukes til å angi hvor saksbehandlingsystemet sin web-tjeneste for å motta dokumenter finnes.  
 
 `knutepunkt.proeprties`
