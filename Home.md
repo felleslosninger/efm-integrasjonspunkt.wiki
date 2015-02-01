@@ -56,7 +56,7 @@ Denne komponenten er laget i Spring Boot. Startkommando (fra modulen adresseregi
 
 `java -jar target/adresseregister-web-1.0-SNAPSHOT.jar`
 
-Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksempel Postman når man jobber mot adresseregisteret. For å registrere et sertifikat kan følgende Http operasjon utføres 
+Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksempel Postman når man jobber mot adresseregisteret. For å registrere et sertifikat kan eksempelvis følgende Http operasjon utføres 
 
 `{
 "organizationNumber" : "958935429", 
