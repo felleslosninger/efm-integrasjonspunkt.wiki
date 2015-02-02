@@ -56,7 +56,7 @@ Denne komponenten er laget i Spring Boot. Startkommando (fra modulen adresseregi
 
 `java -jar target/adresseregister-web-1.0-SNAPSHOT.jar`
 
-### Eksempel sertifikater
+### Eksempelsertifikater
 
 Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksempel Postman når man jobber mot adresseregisteret.  For "convenience" følger her to request-bodyer som kan brukes for å registrere virksomhetssertifikater; Requestene skal postes til "certificates" ressursen, eksempelvis på URL http://localhost:9999/certificates/
 
