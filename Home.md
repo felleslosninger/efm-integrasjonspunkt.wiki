@@ -56,17 +56,9 @@ Denne komponenten er laget i Spring Boot. Startkommando (fra modulen adresseregi
 
 `java -jar target/adresseregister-web-1.0-SNAPSHOT.jar`
 
-Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksempel Postman når man jobber mot adresseregisteret. For å registrere et sertifikat kan eksempelvis følgende Http operasjon utføres 
+### Eksempel sertifikater
 
-``{`
-`"organizationNumber" : "958935429", `
-`"orgName" : "DIFI",`
-  `"pem" : "-----BEGIN CERTIFICATE-----\nMIIEmzCCA4OgAwIBAgIJAKLxkkVLygWUMA0GCSqGSIb3DQEBBQUAMIGPMQswCQYD\nVQQGEwJOTzENMAsGA1UECBMET3NsbzENMAsGA1UEBxMET3NsbzEUMBIGA1UEChQL\nTMOlbmVrYXNzZW4xDDAKBgNVBAsTA0lLVDEbMBkGA1UEAxQSZ2xlbm4uYmVjaEBk\naWZpLm5vMSEwHwYJKoZIhvcNAQkBFhJnbGVubi5iZWNoQGRpZmkubm8wHhcNMTQx\nMjE3MTE1NjM2WhcNMTcxMjE2MTE1NjM2WjCBjzELMAkGA1UEBhMCTk8xDTALBgNV\nBAgTBE9zbG8xDTALBgNVBAcTBE9zbG8xFDASBgNVBAoUC0zDpW5la2Fzc2VuMQww\nCgYDVQQLEwNJS1QxGzAZBgNVBAMUEmdsZW5uLmJlY2hAZGlmaS5ubzEhMB8GCSqG\nSIb3DQEJARYSZ2xlbm4uYmVjaEBkaWZpLm5vMIIBIjANBgkqhkiG9w0BAQEFAAOC\nAQ8AMIIBCgKCAQEA2UwzotUR05wxGS6mpDof5R0vxdskqwuraDHZG/7cw0YjhkT`u\nLgfnqUXyRlaO2Ux2OdZwlkZzT1xnIGmg6M/EP24jPGbz7tOnaImNwhD1DapygcSe\nS5qKNERjiA/uz1X6lhXIy5qMG8zTNBaRc8cj324KxgJQrih6ZHAN7lZ8Fq9XeSLa\nNWw5/trM80lGWrDYc8vovYGx2IeBtGc6UfCoVrlSG7u9itNq5OTRPKdbGc+e3A/0\n4jys6/3COAeYdCBpPGm3L0lnecASsKRMDxYsd85cuTwgMMvtcmqakHIPHHYaX7bD\neOpq/Q092kK/wL9RSnpotnlyM0HHAoKvGpX2/QIDAQABo4H3MIH0MB0GA1UdDgQW\nBBSTn4LQH8qALT5tIxabZbDdzbhe4TCBxAYDVR0jBIG8MIG5gBSTn4LQH8qALT5t\nIxabZbDdzbhe4aGBlaSBkjCBjzELMAkGA1UEBhMCTk8xDTALBgNVBAgTBE9zbG8x\nDTALBgNVBAcTBE9zbG8xFDASBgNVBAoUC0zDpW5la2Fzc2VuMQwwCgYDVQQLEwNJ\nS1QxGzAZBgNVBAMUEmdsZW5uLmJlY2hAZGlmaS5ubzEhMB8GCSqGSIb3DQEJARYS\nZ2xlbm4uYmVjaEBkaWZpLm5vggkAovGSRUvKBZQwDAYDVR0TBAUwAwEB/zANBgkq\nhkiG9w0BAQUFAAOCAQEAZkzOXB7I6MB+7cwjMPo7pXiV0vH6CqQQco54xLM/gNtX\nP0w+lZjJoMc9uF1ShqnVAqZ1B0VS8bRxmBlJeFHaewAkQ+qOlZ3JnYKgYjztRTuh\n5OdRkzNkiO9h6d4otGbMoXHPZRz+5B3b1haxF5GxS0sLv5D9gTQX3U2AapNlAQ8a\nH3fsVPy8S9zDBsO2BHNhBuXKEmVo2dhMwyFRlELbqV3AjrYy3IQZyX4+k9JjStfw\n4CRj9kO+rhniZx9q142NWUH2sK+EY0vX/wyq9vyTNOmxkLDxXc0P9xQesozfufzX\nFSqcwvKypwReOVTYQSFGZIdNA5db87kzLZMKWnMObg==\n-----END CERTIFICATE-----"}
-
-Får å kopiere PEM filer inn i en JSON streng må de "escapes", det finnes et bra verktøy her;
-http://bernhardhaeussner.de/odd/json-escape/ - klipp bare PEM filen inn i verktøyet, så får man en streng ut man kan klippe inn i postman (eller annen REST plugin)
-
-For "convenience" følger her to request-bodyer som kan brukes for å registrere virksomhetssertifikater; Requestene skal postes til "certificates" ressursen, eksempelvis på URL http://localhost:9999/certificates/
+Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksempel Postman når man jobber mot adresseregisteret.  For "convenience" følger her to request-bodyer som kan brukes for å registrere virksomhetssertifikater; Requestene skal postes til "certificates" ressursen, eksempelvis på URL http://localhost:9999/certificates/
 
 `{`
 `"organizationNumber" : "987464291", `
