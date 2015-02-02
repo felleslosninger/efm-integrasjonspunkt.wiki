@@ -1,3 +1,12 @@
+#known issues 
+
+* For å bygge løsningen må du selv konfigurere lokal settings.xml i maven og legge til et "repository" for difi-interne prosjekter. Integrasjonspunktet avhenger av modulene oxalis-outbound og virksomhetssertifikatvalidator. Som en workaround er det mulig å klone modulene fra github - og bygge de selv. 
+
+* All kode som håndterer kvitteringer er å anse som lite prod-klart, og vil ikke fungere bra under last. Årsaken er avhengighet til underliggende filsystem ved generering av kvittering. 
+
+* Prosjektet har ikke prioritert å strømlinjeforme Maven konfigurasjonen og pomer. Det er mange hardkodede avhengigheter mellom modulene i versjon 1.0-SNAPSHOT
+
+
 #moduler
 
 ##Integrasjonspunkt
