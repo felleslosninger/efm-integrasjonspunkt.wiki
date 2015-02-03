@@ -1,3 +1,8 @@
+# Dette dokumentet beskriver det tekniske utviklingsmiljøet til "meldingsutveksling i offentlig sektor, praktisk prøve". 
+
+![tegning](https://drive.google.com/file/d/0B7fhV7I6Niz8Y2ZpRXRjc1BaY0k/view?usp=sharing)
+
+
 #known issues 
 
 * For å bygge løsningen må du selv konfigurere lokal settings.xml i maven og legge til et "repository" for difi-interne prosjekter. Integrasjonspunktet avhenger av modulene oxalis-outbound og virksomhetssertifikatvalidator. Som en workaround er det mulig å klone modulene fra github - og bygge de selv. 
