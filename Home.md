@@ -23,7 +23,7 @@ I et typisk utviklingsmiljø vil man sette opp to integrasjonspunkt (se tegning)
 
 > -Dprivatekeyalias=987464291 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit -Djetty.port=9090
 
--Dprivatekeyalias=974720760 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit -Djetty.port=9091
+>-Dprivatekeyalias=974720760 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit -Djetty.port=9091
 
 Tjenestene til integrasjonspunktet blir  gjort tilgjengelig på følgende URLer 
 
