@@ -73,3 +73,21 @@ Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksemp
 ```"orgName" : "DIFI",```
   ```"pem" : "-----BEGIN CERTIFICATE-----\nMIID/DCCAuSgAwIBAgIEAs0dWzANBgkqhkiG9w0BAQsFADBeMRIwEAYDVQQKEwlEaWZpIHRlc3Qx\nEjAQBgNVBAUTCTk5MTgyNTgyNzE0MDIGA1UEAxMrRElG`SSB0ZXN0IHZpcmtzb21oZXRzc2VydGlm\naWF0IGludGVybWVkaWF0ZTAeFw0xNTAxMDEyMzQ2MzNaFw0xNzAyMDEyMzQ2MzNaMD0xEjAQBgNV\nBAUTCTk3NDcyMDc2MDEnMCUGA1UEAxMeRElGSSB0ZXN0IHZpcmtzb21oZXRzc2VydGlmaWF0MIIB\nIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs5x8oBOdp/8UhixN20lSNl8z9WyrgUSGNtKC\nvuArrIgMw8AcdozlrzJ2sp1Lg94czA1iURtAsky/F3DJ8VGCjvk04jcj/dKuOsMvwGK2TJPn4JPn\nBIeJls/8yvBT1VJnQ0+0xxuenL7vAH5sbP1B2qC6Pnf3WN9l8iQrUTsAzR7nzrwlDI1BWJsmI0PD\ngsoQ5ErEfgw7cDSGi/4S0NiPZUYfeWjha1LTeObDNP6+gfxzI/smT4e/JxcwgYMS/SJLFnPxb7zj\nQNoXuakilYZ3TyPxk8ZwHzJztV5UcykElVGuyhswAOTs/xrJHCnUfF1bLNlffTUVr+zWSfHugQTo\nhQIDAQABo4HiMIHfMIGLBgNVHSMEgYMwgYCAFBwaROx+jMV17T8nbBo+6Vf0hn38oWKkYDBeMRIw\nEAYDVQQKEwlEaWZpIHRlc3QxEjAQBgNVBAUTCTk5MTgyNTgyNzE0MDIGA1UEAxMrRElGSSB0ZXN0\nIHZpcmtzb21oZXRzc2VydGlmaWF0IGludGVybWVkaWF0ZYIEIbToeDAdBgNVHQ4EFgQUg1V9fWXp\n17AzpIFKLRg+w+lCnA0wCQYDVR0TBAIwADAVBgNVHSAEDjAMMAoGCGCEQgEBAQFkMA4GA1UdDwEB\n/wQEAwIEsDANBgkqhkiG9w0BAQsFAAOCAQEARBc7eqN4p0a9Qifsm1IblS9F5HC06VYQRA6MjihV\nzZILeN3nf1w4TShzrWCKPJBjPBycfXoKzxsIaQpSIKVw/hBmZ/l/xyTGZinAG2YgpDEdS+FbEh24\ndXhMNRKO07YhArVcUacrmV9UqZwCwulrvF34Y2kKpLUBZs1Sp9b29heLOR+Z1Xefl3k496HViZs9\n6EJuAak/ydgonwcxxLRhgP70E/IFEygTOLiOxNR9Hec4snWK2nRpMLZq/oQlpxC3SbbkOVAx2ufl\nd+SaMaGEVI32ySdbRSuEsskIDx0zy5rZuzaudcNdwLKWaHtB8pk1KJtpEFu2LCo4kK1I4TWx1Q==\n-----END CERTIFICATE-----\n"}``
 ``}``
+
+##SBD-Reader
+
+Denne modulen brukes til å flytte SBD filer fra enten Oxalis inbound eller filsystemet til mottakende integrasjonspunkt. Modulen er kommandolinjebasert 
+
+>java -jar target/sbd-reader-1.0-SNAPSHOT-jar-with-dependencies.jar 
+>usage: sbdreader
+> -d,--inputdirectiory    The folder from which to read XMLs
+> -f,--inputfile <arg>    URI for a Standard Business document
+> -h,--help               print this message
+> -k,--knutepunkt <arg>   URL for the knutepunkt to call
+> -r                      Recursively go trough sub-folders
+
+For å flytte en fil fra lokalt filsystem til mottakende integrasjonspunkt kan man for eksmpel kjøre kommandlinjen 
+
+
+> java -jar target/sbd-reader-1.0-SNAPSHOT-jar-with-dependencies.jar -f 987464291-1422945602331.xml -k http://localhost:9090/integrasjonspunkt/receive
+ 
