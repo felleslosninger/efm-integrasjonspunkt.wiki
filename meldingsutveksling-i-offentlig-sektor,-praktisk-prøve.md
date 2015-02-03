@@ -75,7 +75,7 @@ Adresseregisteret brukes til å slå opp virksomhetssertifikat basert på organi
 
 Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksempel Postman når man jobber mot adresseregisteret.  Her følger her to request-bodyer som kan brukes for å registrere virksomhetssertifikater; Requestene skal postes til "certificates" ressursen, eksempelvis på URL http://localhost:9999/certificates/ - disse sertifikatene er med i vedlagte keystore.
 
->Last opp følgende to sertifikater til adresseregisteret
+>Last opp følgende to sertifikater til adresseregisteret. POST metode til http://localhost:9999/certificates/ 
 
 `{`
 `"organizationNumber" : "987464291", `
