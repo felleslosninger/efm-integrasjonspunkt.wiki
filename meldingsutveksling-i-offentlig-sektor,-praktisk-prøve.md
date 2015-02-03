@@ -1,4 +1,4 @@
-Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hvordan kan kommer i gang med utvikling.
+Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hvordan kan kommer i gang med utvikling. Tegningen under viser hvilke komponenter som er i bruk i en ende-til ende overføring av dokument. Alle prosessene kjøres typisk på lokal utviklingsmaskin, med unntak  NOARK-system "simulator". 
 
 ![tegning](https://lh3.googleusercontent.com/hXPzMFZAfFAY5Y_MnFo1mEJUa05seIX85xPkxurDcPZtuJgG374gQ7c0wSJ3z4mODCIXP7UZn1o=w2560-h1318)
 
