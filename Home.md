@@ -53,13 +53,14 @@ Integrasjonspunktet leser også adresseregister.properties for å angi adressen 
 
 Adresseregisteret brukes til å slå opp virksomhetssertifikat basert på organisasjonsnummer. For at integrasjonspunktet skal fungere må sertifikat til både mottaker og avsender være i adresseregisteret. 
  
-Denne komponenten er laget i Spring Boot. Startkommando (fra modulen adresseregister-web)
-
-`java -jar target/adresseregister-web-1.0-SNAPSHOT.jar`
+>Start adresseregisteret. Working directory skal være satt til modulen adresseregister-web
+>java -jar target/adresseregister-web-1.0-SNAPSHOT.jar
 
 ### Eksempelsertifikater
 
 Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksempel Postman når man jobber mot adresseregisteret.  Her følger her to request-bodyer som kan brukes for å registrere virksomhetssertifikater; Requestene skal postes til "certificates" ressursen, eksempelvis på URL http://localhost:9999/certificates/ - disse sertifikatene er med i vedlagte keystore.
+
+>Last opp følgende to sertifikater til adresseregisteret
 
 `{`
 `"organizationNumber" : "987464291", `
