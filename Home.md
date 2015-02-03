@@ -17,45 +17,37 @@ Denne modulen implementerer en webtjeneste som implementerer BEST/EDU grensesnit
 
 Implementasjonen er basert på JAX-WS versjon 2.2 som er en del av Java EE7. Prosjektet bygger en app-server agnostisk WAR fil som står på egne ben. I prosjektet har vi kjørt en instans av integrasjonspunktet på skytjenesten Heroku. 
 
-For å teste komponenten lokalt kan man kjøre den i Jetty;
+I et typisk utviklingsmiljø vil man sette opp to integrasjonspunkt (se tegning) - ett for avsender og etter for mottaker. Disse må konfigureres med korrekt Virksomhetssertifikat, og må kjøre på ulike porter. 
 
-> mvn install jetty:run
+> Start to av disse 
 
-Tjenesten blir da gjort tilgjengelig på følgende URL [http://localhost:9090/integrasjonspunkt/noarkExchange](http://localhost:9090/integrasjonspunkt/noarkExchange)
+> -Dprivatekeyalias=987464291 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit -Djetty.port=9090
 
-### Hendelseslogg
+-Dprivatekeyalias=974720760 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit -Djetty.port=9091
+
+Tjenestene til integrasjonspunktet blir  gjort tilgjengelig på følgende URLer 
+
+* http://localhost:9090/integrasjonspunkt/noarkExchange
+* http://localhost:9090/integrasjonspunkt/receive
+* http://localhost:9091/integrasjonspunkt/noarkExchange
+* http://localhost:9091/integrasjonspunkt/receive
+
 integrasjonspunktet loggfører viktige hendelser, og disse gjøres tilgjengelig via et REST grensesnitt.
-
-GET operasjon
 http://localhost:9090/integrasjonspunkt/api/eventLog/event
 
-"since" er dato i Java System.currentTimeMillis() -format og angir den eldste hendelsen man vil hente. Bruker man 0 får man alle. Dette er en valgfri parameter parameter, default =0. 
-
-POST operasjon skriver til loggen
-http://localhost:9090/integrasjonspunkt/api/eventLog/event
-
-Eksempel request
-`{`
-  `"uuid": "d146db30-7094-11e4-9803-0800200c9a66",`
-  `"sender": "111111111", `
-  `"receiver": "2222222", `
-  `"timeStamp": "0", `
-  `"processState": "AAPNINGS_KVITTERING_SENT"`
-`}`
-
-## Hvordan pushe til Heroku?
+## Hvordan pushe integrasjonspunkt til Heroku?
 
 Fordi applikasjonen ikke ligger på rotnivå i repository må man gjøre et lite triks for å pushe til Heroku. Man må stå i repositpory rot, og kjøre denne git kommandoen. 
 
  `git push heroku `git subtree split --prefix praktiskprove master`:master --force`
 
 ## Konfigurasjon
-Integrasjonspunktet har en konfigurasjonsfil som brukes til å angi hvor saksbehandlingsystemet sin web-tjeneste for å motta dokumenter finnes.  
+Integrasjonspunktet har en konfigurasjonsfil som brukes til å angi hvor saksbehandlingsystemet sin web-tjeneste for å motta dokumenter finnes. Dette er nødvendig for "mottaker", men siden integrasjonspunkt er symetriske skal alltid denne property filen være med.  
 
 `integrasjonspunkt.proeprties`
 noarksystem.endpointURL=http://muv-saksbehandling.herokuapp.com/noarkExchange
 
-Integrasjonspunktet leser også adresseregister.properties for å angi adressen til adresseregister
+Integrasjonspunktet leser også adresseregister.properties for å angi adressen til adresseregister.
 
 ## Adresseregister
 
