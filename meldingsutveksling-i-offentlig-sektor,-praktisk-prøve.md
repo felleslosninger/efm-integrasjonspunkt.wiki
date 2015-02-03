@@ -1,5 +1,3 @@
-#  "meldingsutveksling i offentlig sektor, praktisk prøve". 
-
 Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hvordan kan kommer i gang med utvikling.
 
 ![tegning](https://lh3.googleusercontent.com/hXPzMFZAfFAY5Y_MnFo1mEJUa05seIX85xPkxurDcPZtuJgG374gQ7c0wSJ3z4mODCIXP7UZn1o=w2560-h1318)
