@@ -1,6 +1,6 @@
 # Dette dokumentet beskriver det tekniske utviklingsmiljøet til "meldingsutveksling i offentlig sektor, praktisk prøve". 
 
-![tegning](https://drive.google.com/file/d/0B7fhV7I6Niz8Y2ZpRXRjc1BaY0k/view?usp=sharing)
+![tegning](https://lh3.googleusercontent.com/hXPzMFZAfFAY5Y_MnFo1mEJUa05seIX85xPkxurDcPZtuJgG374gQ7c0wSJ3z4mODCIXP7UZn1o=w2560-h1318)
 
 
 #known issues 
