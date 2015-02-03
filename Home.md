@@ -79,7 +79,7 @@ Vi anbefaler på det sterkeste å bruke en REST plugin til nettleser. For eksemp
 Denne modulen brukes til å flytte SBD filer fra enten Oxalis inbound eller filsystemet til mottakende integrasjonspunkt. Modulen er kommandolinjebasert 
 
 >java -jar target/sbd-reader-1.0-SNAPSHOT-jar-with-dependencies.jar 
->usage: sbdreader
+>usage: sbdreader  
 > -d,--inputdirectiory    The folder from which to read XMLs  
 > -f,--inputfile <arg>    URI for a Standard Business document  
 > -h,--help               print this message  
