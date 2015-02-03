@@ -80,6 +80,7 @@ Denne modulen brukes til å flytte SBD filer fra enten Oxalis inbound eller fils
 
 >java -jar target/sbd-reader-1.0-SNAPSHOT-jar-with-dependencies.jar  
 >usage: sbdreader  
+>
 > -d,--inputdirectiory    The folder from which to read XMLs  
 > -f,--inputfile <arg>    URI for a Standard Business document  
 > -h,--help               print this message  
@@ -88,6 +89,11 @@ Denne modulen brukes til å flytte SBD filer fra enten Oxalis inbound eller fils
 
 For å flytte en fil fra lokalt filsystem til mottakende integrasjonspunkt kan man for eksmpel kjøre kommandlinjen 
 
-
 > java -jar target/sbd-reader-1.0-SNAPSHOT-jar-with-dependencies.jar -f 987464291-1422945602331.xml -k http://localhost:9090/integrasjonspunkt/receive
+ 
+## NOARK "simulator"
+
+Noark-systemene eksponerer samme grensesnitt som integrasjonspunktet (putMessage). Man kan derfor bruke en ekstra installasjon av et integrajonspunkt som en et Mock-noarksystem. Prosjektet har et kjørende integrasjonspunkt som er konfigurert til utelukkende logge inkommende meldinger i hendelsesloggen på skytjenesten Heroku.
+
+Man kan også bruke et "vanlig" integrasojonspunkt, startet med jetty:run, til dette, men da må man sette Spring profilen til "heroku" (burde strengt tatt vært døpt om til "noarksim", "logonly" eller noe i den retningen)
  
