@@ -3,7 +3,7 @@ Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hv
 ![tegning](https://lh3.googleusercontent.com/hXPzMFZAfFAY5Y_MnFo1mEJUa05seIX85xPkxurDcPZtuJgG374gQ7c0wSJ3z4mODCIXP7UZn1o=w2560-h1318)
 
 
-#known issues 
+##known issues 
 
 * For å bygge løsningen må du selv konfigurere lokal settings.xml i maven og legge til et "repository" for difi-interne prosjekter. Integrasjonspunktet avhenger av modulene oxalis-outbound og virksomhetssertifikatvalidator. Som en workaround er det mulig å klone modulene fra github - og bygge de selv. 
 
@@ -11,9 +11,19 @@ Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hv
 
 * Prosjektet har ikke prioritert å strømlinjeforme Maven konfigurasjonen og pomer. Det er mange hardkodede avhengigheter mellom modulene i versjon 1.0-SNAPSHOT
 
+## Oxalis og virksomhetssertifikatvalidator
 
-#moduler
+Det er nødvendig å klone + bygge følgende moduler før man bygger prosjektet. Alternativt kan man som nevnt i "known issues" konfigurere et difi-internt repository i parent-pom.   
 
+> git clone https://github.com/difi/oxalis.git
+> git clone https://github.com/difi/Virksomhetsserifikatvalidator.git
+
+## Ubegrenset krypering
+
+Installer følgende i den kjørende JVMen man skal bruke
+http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html
+
+# moduler
 ##Integrasjonspunkt
 Denne modulen implementerer en webtjeneste som implementerer BEST/EDU grensesnittet. Komponenten har to funksjoner. og eksponerer en web-tjeneste med to endepunkter. 
 
