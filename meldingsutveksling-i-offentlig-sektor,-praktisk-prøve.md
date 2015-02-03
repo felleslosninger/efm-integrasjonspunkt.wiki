@@ -24,6 +24,8 @@ Installer følgende i den kjørende JVMen man skal bruke
 http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html
 
 # moduler
+Her følger en oversikt over modulene som inngår i et lokalt utviklingsmiljø.  
+
 ##Integrasjonspunkt
 Denne modulen implementerer en webtjeneste som implementerer BEST/EDU grensesnittet. Komponenten har to funksjoner. og eksponerer en web-tjeneste med to endepunkter. 
 
