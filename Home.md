@@ -96,4 +96,9 @@ For å flytte en fil fra lokalt filsystem til mottakende integrasjonspunkt kan m
 Noark-systemene eksponerer samme grensesnitt som integrasjonspunktet (putMessage). Man kan derfor bruke en ekstra installasjon av et integrajonspunkt som en et Mock-noarksystem. Prosjektet har et kjørende integrasjonspunkt som er konfigurert til utelukkende logge inkommende meldinger i hendelsesloggen på skytjenesten Heroku.
 
 Man kan også bruke et "vanlig" integrasojonspunkt, startet med jetty:run, til dette, men da må man sette Spring profilen til "heroku" (burde strengt tatt vært døpt om til "noarksim", "logonly" eller noe i den retningen)
- 
+
+Så lenge instansen kjører står DIFI eller andre fritt til å bruke følgende heroku web dyno http://muv-saksbehandling.herokuapp.com/
+
+EventLog leses på  
+
+>http://muv-saksbehandling.herokuapp.com/api/eventLog/event
