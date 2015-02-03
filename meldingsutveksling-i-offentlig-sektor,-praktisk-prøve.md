@@ -13,10 +13,10 @@ Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hv
 
 ## Oxalis og virksomhetssertifikatvalidator
 
-Det er nødvendig å klone + bygge følgende moduler før man bygger prosjektet. Alternativt kan man som nevnt i "known issues" konfigurere et difi-internt repository i parent-pom.   
+Det er nødvendig å klone + bygge følgende moduler før man bygger prosjektet. Alternativt kan man som nevnt i "known issues" konfigurere et difi-internt repository i parent-pom.
 
-> git clone https://github.com/difi/oxalis.git
-> git clone https://github.com/difi/Virksomhetsserifikatvalidator.git
+> git clone https://github.com/difi/oxalis.git  
+> git clone https://github.com/difi/Virksomhetsserifikatvalidator.git  
 
 ## Ubegrenset krypering
 
