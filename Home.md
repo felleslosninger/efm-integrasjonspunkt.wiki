@@ -80,11 +80,11 @@ Denne modulen brukes til å flytte SBD filer fra enten Oxalis inbound eller fils
 
 >java -jar target/sbd-reader-1.0-SNAPSHOT-jar-with-dependencies.jar 
 >usage: sbdreader
-> -d,--inputdirectiory    The folder from which to read XMLs
-> -f,--inputfile <arg>    URI for a Standard Business document
-> -h,--help               print this message
-> -k,--knutepunkt <arg>   URL for the knutepunkt to call
-> -r                      Recursively go trough sub-folders
+> -d,--inputdirectiory    The folder from which to read XMLs  
+> -f,--inputfile <arg>    URI for a Standard Business document  
+> -h,--help               print this message  
+> -k,--knutepunkt <arg>   URL for the knutepunkt to call  
+> -r                      Recursively go trough sub-folders  
 
 For å flytte en fil fra lokalt filsystem til mottakende integrasjonspunkt kan man for eksmpel kjøre kommandlinjen 
 
