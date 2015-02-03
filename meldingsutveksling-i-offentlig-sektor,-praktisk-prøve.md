@@ -7,7 +7,7 @@ Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hv
 
 * All kode som håndterer kvitteringer er å anse som lite prod-klart, og vil ikke fungere bra under last. Årsaken er avhengighet til underliggende filsystem ved generering av kvittering. 
 
-* Prosjektet har ikke prioritert å strømlinjeforme Maven konfigurasjonen og pomer. Det er mange hardkodede avhengigheter mellom modulene i versjon 1.0-SNAPSHOT
+* Prosjektet har ikke prioritert å strømlinjeforme Maven konfigurasjonen og pomer. Det er for eksempel mange avhengigheter til versjon 1.0-SNAPSHOT - istedet for å bruke en maven variabel fra parent. 
 
 ## Oxalis og virksomhetssertifikatvalidator
 
