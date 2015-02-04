@@ -24,6 +24,7 @@ Det er nødvendig å klone + bygge følgende moduler før man bygger prosjektet.
 
 Installer følgende i den kjørende JVMen man skal bruke
 http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html
+(%JAVA_HOME%\jre\lib\security)
 
 # moduler
 Her følger en oversikt over modulene som inngår i et lokalt utviklingsmiljø.  
