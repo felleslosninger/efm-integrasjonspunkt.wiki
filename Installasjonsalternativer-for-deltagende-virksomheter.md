@@ -1,10 +1,10 @@
 Virksomheter som skal delta i meldingsutveksling må ha installert eget integrasjonspunkt. DIFI kan tilby flere alternative modeller for drift av integrasjonspunktet, og hver virksomhet kan selv velge hva som passer best den lokale driftsorganisasjonen. 
 
-TODO: DIFI må vurdere om alle modeller er ønskelig, eller om Virksomheter ikke skal få velge alle. 
+DIFI må vurdere om alle modeller skal tilbys deltagende virksomheter.  
 
 # Kun Java 
 
-Med denne modellen driftes integrasjonspunktet som en Javaapplikasjon som kun krever Java installert. Virksomheten laster ned og starter "Deploy Manager", som igjen laster ned og starter siste- eller en spesifikk versjon av integrasjonspunktet. 
+Med denne modellen driftes integrasjonspunktet som en Javaapplikasjon som kun krever Java installert. Virksomheten laster ned og starter "Deploy Manager", som igjen laster ned og starter siste- eller en spesifikk versjon av integrasjonspunktet.
 
 # Docker 
 
