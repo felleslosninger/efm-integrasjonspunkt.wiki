@@ -38,7 +38,7 @@ Hvis virksomheten allerede har et etablert et Java Enterprise Edition basert dri
 
 Fordeler
 
-* Store organisasjoner som har programvare og rutiner for overvåking og varsling vil kunne drifte integrasjonspunkt i eksisterende infrastruktur. Slike organisasjoner kan være negative til å drifte en applikasjon utenfor.  
+* Eksisterende programvare og rutiner for overvåking og varsling benyttes også for integrasjonspunktet
 
 Ulemper
 
