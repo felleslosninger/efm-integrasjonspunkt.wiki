@@ -6,17 +6,17 @@ DIFI må vurdere om alle modeller skal tilbys deltagende virksomheter.
 
 # Kun Java 
 
-Med denne modellen driftes integrasjonspunktet som en Javaapplikasjon som kun krever Java installert. Virksomheten laster ned og starter "Deploy Manager", som igjen laster ned og starter siste- eller en spesifikk versjon av integrasjonspunktet.
+Med denne modellen driftes integrasjonspunktet som en Javaapplikasjon som kun krever Java installert. Virksomheten laster ned og starter "Deploy Manager", en komponent skrevet av DIFI. Denne vil igjen sørge for å laste ned og kjøre siste, eller manuelt satt versjon av integrasjonspunktet.
 
 Fordeler
 
 * Minimal jobb for organisasjonen sin driftsavdeling under installasjon
-* Færre komponenter gir færre feilkilder. Dette er en "minimalistisk" tilnærming. 
-
+* Færre komponenter gir færre feilkilder
+ 
 Ulemper
 
-* DIFI har ikke kontroll over miljøet rundt integrasjonspunktet. Egenskaper som Javaversjon, version og type operativsystem, hvor mye minne Javaprosessen får tildelt og strategi for garbage collection blir overlatt til organisasjonens driftsavdeling. Dette kan føre til ikke optimal drift.    
-* Det blir en manuell prosess å oppdatere deployment manager 
+* DIFI har ikke kontroll over miljøet rundt integrasjonspunktet. Egenskaper som Javaversjon, versjon og type av operativsystem, hvor mye minne Javaprosessen får tildelt og strategi andre Java VM parametere blir overlatt til organisasjonens driftsavdeling. Dette kan føre til ikke optimal drift.    
+* Det er en manuell prosess å oppdatere deployment manager 
 
 # Docker 
 
@@ -25,7 +25,7 @@ Hvis virksomheten allerede benytter Docker, eller foretrekker en containermodell
 Fordeler
 
 * Deployment manager kan oppgraderes ved å installere nytt docker image
-* DIFI har kontroll på miljøet rundt integrasjonspunktet  
+* DIFI har kontroll på miljøet rundt integrasjonspunktet. Egenskaper som Javaversjon, versjon og type av operativsystem, hvor mye minne Javaprosessen får tildelt og andre Java VM parametere blir bestemmes av DIFI.  
 
 Ulemper
 
