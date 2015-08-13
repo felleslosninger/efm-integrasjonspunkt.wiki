@@ -10,3 +10,6 @@ Det er noen designvalg som må tas og implementeres.
 
 ## SSH nøkkelhåndtering
 For øyeblikket har vi valgt å la private key ligge på classpath. Filen må hete "test_key". Nøklene genereres ved hjelp av ssh-keygen.
+
+## Kvitteringer
+Etter Altinns flyt så skal avsender hente en kvittering med status på meldingen. Dette er da en async process i forhold til selve meldingen. For å få bekreftet at meldingen er hentet av mottaker må man hente ut en kvittering etter at mottaker har lastet ned filen. Så en eller annen polling mekanisme er nødvendig.
