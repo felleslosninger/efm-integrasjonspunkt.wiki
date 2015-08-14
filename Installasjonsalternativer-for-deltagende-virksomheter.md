@@ -25,7 +25,7 @@ Hvis virksomheten allerede benytter Docker, eller foretrekker en containermodell
 Fordeler
 
 * Deployment manager kan oppgraderes ved å installere nytt docker image
-* DIFI har kontroll på miljøet rundt integrasjonspunktet. Egenskaper som Javaversjon, versjon og type av operativsystem, hvor mye minne Javaprosessen får tildelt og andre Java VM parametere blir bestemmes av DIFI.  
+* DIFI har kontroll på miljøet rundt integrasjonspunktet.   
 
 Ulemper
 
