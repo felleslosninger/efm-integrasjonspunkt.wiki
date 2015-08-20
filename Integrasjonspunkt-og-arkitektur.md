@@ -6,10 +6,15 @@ Det er også en forutsetning at integrasjonspunktet skal driftes med minimal inn
    
 Disse faktorene stiller spesielle krav til integrasjonspunktet sin arkitektur, påvirker tekniske valg og vil påvirke hvordan programkoden utformes. 
 
-Integrasjonspunktet sin oppgave oppsummeres til følgende operasjoner 
+Integrasjonspunktet har to hovedfunksjoner
 
-* Mottak (fra saksbehandlingsystem)
-* Mottak (fra transport)
-* Dokumentpakking og kryptografiske operasjoner  
-* Transport
+## Overlevering fra sak/arkivløsning til transport
+## Mottak fra transport og overlevering til saksbehandlingssystem
 
+
+
+
+ 
+ 
+
+ 
