@@ -8,20 +8,28 @@ Disse faktorene stiller spesielle krav til integrasjonspunktet sin arkitektur, p
 
 Integrasjonspunktet har to hovedfunksjoner
 
+* Overlevering fra sak/arkivløsning til transport
+* Mottak fra transport og overlevering til sak/arkivløsning
+
+Overlevering fra sak/arkivløsning til skjer synkront i forbindelse med en brukerinteraksjon. Det er derfor viktig at denne operasjonen returnerer med en statuskode så raskt som mulig.
+
+Mottak fra transport og overlevering til importmodul i sak/arkivløsning skjer typisk satsvis, og det er derfor ikke kritisk med rask responstid.    
+
 ## Overlevering fra sak/arkivløsning til transport
-## Mottak fra transport og overlevering til saksbehandlingssystem
+
+For å oppnå forutsigbar ytelse er det behov for å innføre en kømekanisme i integrasjonspunktet. På den måten vil  Integrasjonspunktet kun legge en melding på en kø før den returnerer en statuskode tilbake til sak/arkivløsningen. Forutsigbar ytelse i integrasjonspunktet kan garanteres fordi selve transporten av dokumentkøen kan serialiseres. 
+
+Implikasjonene av dette arkitekturvalget er at avsender, når statuskode leveres fra integrasjonspunktet kun vet med sikkerhet at at meldingen er korrekt levert til integrasjonspunktet og er lagret på kø. Avsender har ikke kontroll på når meldingen faktisk avleveres til transportmekanismen.        
+
+
 
 ## Skalerbarhet og kapasitetsplanlegging
  
-Vi anbefaler å ytelsesteste integrasjonspunktet isolert for å identifisere hva slags maskinvare som er nødvendig for å oppnå tilfredsstillende responstider og ytelse for normal last. Samtidig bør man gjøre en 
-
 Siden integrasjonspunktet installeres via Deployment Manager og er en isolert komponent virksomhetens driftsorganisasjons skal behøve å vite minimalt om er det mest naturlig å se på vertikal skalering av integrasjonspunktet. 
 
 Dersom det skulle bli behov for enkelte virksomheter å skalere vertikalt, over flere noder, regner vi med at de selv vil ha kompetanse til å konfigurere lastbalansering, proxyserver osv.
 
-DIFI kan utarbeide en veileder for deltagende virksomheter som gjør det enkelt å velge maskinvare basert på behov. Dokumentstørrelse og frekvens på meldingssendig vil være avgjørende parametre. DIFI kan for eksempel forenkle prosessen for virksomheten ved å definere et ferdig sett konfigurasjoner
-
-Ulike konfigurasjoner kan eksempelvis beskrives slik
+Vi anbefaler å ytelsesteste integrasjonspunktet isolert for å identifisere hva slags maskinvare som er nødvendig for å oppnå tilfredsstillende responstider og ytelse for typisk last. DIFI kan deretter utarbeide en veileder for deltagende virksomheter som gjør det enkelt å velge maskinvare basert på behov. Dokumentstørrelse og frekvens på meldingssendig vil være avgjørende parametre. DIFI kan for eksempel forenkle prosessen for virksomheten ved å definere et ferdig sett konfigurasjoner slik;
 
 |Installasjon|Enget for|CPU|Diskplass|VM Size |
 |----|---|---|---|----|
@@ -29,7 +37,6 @@ Ulike konfigurasjoner kan eksempelvis beskrives slik
 |MEDIUM|gjennomsnittlig dokumentstørrelse: 40mb, frekvens: opp til 120 meldinger/time|4 kjerner|1000mb|1024mb|
 |LARGE| gjennomsnittlig dokumentstørrelse: 900,b, frekvens: opp til 360 meldinger/time|8 kjerner|5000mb|1024mb|
  
-_OBS OBS- Kun Eksempel_
 
  
  
