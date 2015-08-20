@@ -8,8 +8,7 @@ Disse faktorene stiller spesielle krav til integrasjonspunktet sin arkitektur, p
 
 Integrasjonspunktet sin oppgave kan beskrives i tre steg 
 
-### Mottak (fra saksbehandlingsystem)
-
-### Mottak (fra transport)
-
-### Dokumentpakking og kryptografiske operasjoner  
+* Mottak (fra saksbehandlingsystem)
+* Mottak (fra transport)
+* Dokumentpakking og kryptografiske operasjoner  
+* Transport
