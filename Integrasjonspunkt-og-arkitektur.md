@@ -11,9 +11,26 @@ Integrasjonspunktet har to hovedfunksjoner
 ## Overlevering fra sak/arkivløsning til transport
 ## Mottak fra transport og overlevering til saksbehandlingssystem
 
+## Skalerbarhet og kapasitetsplanlegging
+ 
+Vi anbefaler å ytelsesteste integrasjonspunktet isolert for å identifisere hva slags maskinvare som er nødvendig for å oppnå tilfredsstillende responstider og ytelse for normal last. Samtidig bør man gjøre en 
+
+## skalering
+
+Siden integrasjonspunktet installeres via Deployment Manager og er en isolert komponent virksomhetens driftsorganisasjons skal behøve å vite minimalt om er det mest naturlig å se på vertikal skalering av integrasjonspunktet. 
+
+DIFI kan utarbeide en veileder for deltagende virksomheter som gjør det enkelt å velge maskinvare basert på hva slags behov de har. Dokumentstørrelse og frekvens på meldingssendig vil være de avgjørende parameterene. DIFI kan for eksempel forenkle prosessen for virksomheten ved å definere definerte konfigurasjoner
+
+En definert konfigurasjon kan for eksempel beskrives slik
+
+|Installasjonstype|Enget for|CPU|Diskplass|VM Heap Size *|
+|SMALL|gjennomsnittlig dokumentstørrelse: 20mb, frekvens: opp til 60 meldinger/time|2 kjerner|500mb|512mb|
+|MEDIUM|gjennomsnittlig dokumentstørrelse: 20mb, frekvens: opp til 60 meldinger/time|2 kjerner|500mb|512mb|
+|LARGE| gjennomsnittlig dokumentstørrelse: 20mb, frekvens: opp til 60 meldinger/time|2 kjerner|500mb|512mb|
+ 
 
 
-
+ 
  
  
 
