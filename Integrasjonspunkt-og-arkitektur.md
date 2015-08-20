@@ -1,8 +1,8 @@
 ## Bakgrunn
 
-Integrasjonspunktet skal håndtere dokumenter av ulik størrelse. Vi antar at dokumenter på flere hundre megabyte ikke er uvanlig i meldingsutvekslingen. Operasjonene som integrasjonspunktet gjør på dokumenter er IO og CPU krevende. Dette kan gjøre det utfordrende å garantere stabil drift ved høy last, kanskje også normalt last, i et driftsmiljø som ikke er kjent for DIFI.
+Integrasjonspunktet skal håndtere dokumenter av ulik størrelse. Vi antar at dokumenter på flere hundre megabyte ikke er uvanlig i meldingsutvekslingen. Operasjonene som integrasjonspunktet gjør på disse dokumentene er IO og CPU krevende. Det er derfor utfordrende å garantere stabil drift i et driftsmiljø som ikke er kjent for DIFI. 
 
-Det er også en forutsetning at integrasjonspunktet skal driftes med minimal innsats og kompetanse fra deltagende virksomhet. 
+Siden IT Kompetansen er varierende i de deltagende virksomhetene er det også en forutsetning at integrasjonspunktet skal driftes med minimal innsats og kompetanse virksomheten. 
    
 Disse faktorene stiller spesielle krav til integrasjonspunktet sin arkitektur, påvirker tekniske valg og vil påvirke hvordan programkoden utformes. 
 
@@ -11,17 +11,13 @@ Integrasjonspunktet har to hovedfunksjoner
 * Overlevering fra sak/arkivløsning til transport
 * Mottak fra transport og overlevering til sak/arkivløsning
 
-Overlevering fra sak/arkivløsning til skjer synkront i forbindelse med en brukerinteraksjon. Det er derfor viktig at denne operasjonen returnerer med en statuskode så raskt som mulig.
-
-Mottak fra transport og overlevering til importmodul i sak/arkivløsning skjer typisk satsvis, og det er derfor ikke kritisk med rask responstid.    
+Overlevering fra sak/arkivløsning til skjer synkront i forbindelse med en brukerinteraksjon. Det er derfor viktig at denne operasjonen returnerer med en statuskode så raskt som mulig. Mottak fra transport og overlevering til importmodul i sak/arkivløsning skjer typisk satsvis, og det er derfor ikke kritisk med rask responstid.    
 
 ## Overlevering fra sak/arkivløsning til transport
 
-For å oppnå forutsigbar ytelse er det behov for å innføre en kømekanisme i integrasjonspunktet. På den måten vil  Integrasjonspunktet kun legge en melding på en kø før den returnerer en statuskode tilbake til sak/arkivløsningen. Forutsigbar ytelse i integrasjonspunktet kan garanteres fordi selve transporten av dokumentkøen kan serialiseres. 
+For å oppnå forutsigbar ytelse er det behov for å innføre en kømekanisme i integrasjonspunktet. På den måten vil  Integrasjonspunktet kun legge en melding på kø før den returnerer en statuskode tilbake til sak/arkivløsningen. Forutsigbar ytelse i integrasjonspunktet kan garanteres fordi selve transporten av dokumenter i køen kan serialiseres. Hvis man innfører et persistent dokumentlager får man også feiltoleranse, og integrasjonspunktet kan forsøke å sende en melding helt til den er akseptert av transportmekanismen. 
 
 Implikasjonene av dette arkitekturvalget er at avsender, når statuskode leveres fra integrasjonspunktet kun vet med sikkerhet at at meldingen er korrekt levert til integrasjonspunktet og er lagret på kø. Avsender har ikke kontroll på når meldingen faktisk avleveres til transportmekanismen.        
-
-
 
 ## Skalerbarhet og kapasitetsplanlegging
  
