@@ -23,7 +23,7 @@ DIFI kan utarbeide en veileder for deltagende virksomheter som gjør det enkelt 
 
 En definert konfigurasjon kan for eksempel beskrives slik
 
-|Installasjonstype|Enget for|CPU|Diskplass|VM Heap Size |
+|Installasjon|Enget for|CPU|Diskplass|VM Size |
 |----|---|---|---|----|
 |SMALL|gjennomsnittlig dokumentstørrelse: 20mb, frekvens: opp til 60 meldinger/time|2 kjerner|500mb|512mb|
 |MEDIUM|gjennomsnittlig dokumentstørrelse: 40mb, frekvens: opp til 120 meldinger/time|4 kjerner|1000mb|1024mb|
