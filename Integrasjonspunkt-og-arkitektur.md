@@ -15,13 +15,13 @@ Integrasjonspunktet har to hovedfunksjoner
  
 Vi anbefaler å ytelsesteste integrasjonspunktet isolert for å identifisere hva slags maskinvare som er nødvendig for å oppnå tilfredsstillende responstider og ytelse for normal last. Samtidig bør man gjøre en 
 
-## skalering
-
 Siden integrasjonspunktet installeres via Deployment Manager og er en isolert komponent virksomhetens driftsorganisasjons skal behøve å vite minimalt om er det mest naturlig å se på vertikal skalering av integrasjonspunktet. 
 
-DIFI kan utarbeide en veileder for deltagende virksomheter som gjør det enkelt å velge maskinvare basert på hva slags behov de har. Dokumentstørrelse og frekvens på meldingssendig vil være de avgjørende parameterene. DIFI kan for eksempel forenkle prosessen for virksomheten ved å definere definerte konfigurasjoner
+Dersom det skulle bli behov for enkelte virksomheter å skalere vertikalt, over flere noder, regner vi med at de selv vil ha kompetanse til å konfigurere lastbalansering, proxyserver osv.
 
-En definert konfigurasjon kan for eksempel beskrives slik
+DIFI kan utarbeide en veileder for deltagende virksomheter som gjør det enkelt å velge maskinvare basert på behov. Dokumentstørrelse og frekvens på meldingssendig vil være avgjørende parametre. DIFI kan for eksempel forenkle prosessen for virksomheten ved å definere et ferdig sett konfigurasjoner
+
+Ulike konfigurasjoner kan eksempelvis beskrives slik
 
 |Installasjon|Enget for|CPU|Diskplass|VM Size |
 |----|---|---|---|----|
