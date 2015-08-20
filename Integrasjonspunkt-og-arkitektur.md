@@ -29,7 +29,7 @@ En definert konfigurasjon kan for eksempel beskrives slik
 |MEDIUM|gjennomsnittlig dokumentstørrelse: 40mb, frekvens: opp til 120 meldinger/time|4 kjerner|1000mb|1024mb|
 |LARGE| gjennomsnittlig dokumentstørrelse: 900,b, frekvens: opp til 360 meldinger/time|8 kjerner|5000mb|1024mb|
  
-
+_OBS OBS- Kun Eksempel_
 
  
  
