@@ -41,16 +41,19 @@ I et typisk utviklingsmiljø vil man sette opp to integrasjonspunkt (se tegning)
 
 > Start to av disse 
 
-> mvn jetty:run -Dprivatekeyalias=987464291 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit -Djetty.port=9090
 
-> mvn jetty:run -Dprivatekeyalias=974720760 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit -Djetty.port=9091
+
+> java -jar -Dprivatekeyalias=987464291 -Dprivatekeyloacation=/test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
+
+
+> java -jar -Dprivatekeyalias=974720760 -Dprivatekeyloacation=/test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
 
 Tjenestene til integrasjonspunktet blir  gjort tilgjengelig på følgende URLer 
 
-* http://localhost:9090/integrasjonspunkt/noarkExchange
-* http://localhost:9090/integrasjonspunkt/receive
-* http://localhost:9091/integrasjonspunkt/noarkExchange
-* http://localhost:9091/integrasjonspunkt/receive
+* http://localhost:9090/noarkExchange
+* http://localhost:9090/receive
+* http://localhost:9091/noarkExchange
+* http://localhost:9091/receive
 
 integrasjonspunktet loggfører viktige hendelser, og disse gjøres tilgjengelig via et REST grensesnitt.
 http://localhost:9090/integrasjonspunkt/api/eventLog/event
