@@ -16,3 +16,21 @@ Eureka serveren holder styr på hvilke tjenester som er registrert til en hver t
 Lokal konfigurasjon dreier seg om det som er spesifikt for organisasjonen. Dette vil blant annet omfatte sertifikater, brukernavn og passord.
 
 I utgangspunktet tenker vi at denne typen konfigurasjon vil være på propertyfiler som man må sørge for å holde vedlike. Integrasjonspunktet skal kunne bruke de siste verdiene i disse filene uten å måtte restarte integrasjonspunktet.
+
+### nøkler og oppstart av integrasjonspunkt
+
+Integrasjonspunktet trenger tilgang til et virksomhetssertifikat i en Java Key Store (JKS) på lokalt filsystem. Oppstartsparametere brukes for å bestemme lokasjon, passord og alias for privatnøkkelen.  
+ 
+Integrasjonspunktet startes slk
+
+> java -jar -Dprivatekeyalias=987464291 -Dkeystorelocation=test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
+
+Tjenestene gjæres tilgjengelig på følgende URLer 
+
+* http://localhost:9090/noarkExchange
+* http://localhost:9090/receive
+* http://localhost:9091/noarkExchange
+* http://localhost:9091/receive
+
+Integrasjonspunktet loggfører viktige hendelser, og disse gjøres tilgjengelig via et REST grensesnitt.
+http://localhost:9090/api/eventLog/event
