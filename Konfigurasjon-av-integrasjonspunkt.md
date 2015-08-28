@@ -15,7 +15,7 @@ Eureka serveren holder styr på hvilke tjenester som er registrert til en hver t
 ## Lokal konfigurasjon
 Lokal konfigurasjon dreier seg om det som er spesifikt for organisasjonen. Dette vil blant annet omfatte sertifikater, brukernavn og passord.
 
-I utgangspunktet tenker vi at denne typen konfigurasjon vil være på propertyfiler som man må sørge for å holde vedlike. Integrasjonspunktet skal kunne bruke de siste verdiene i disse filene uten å måtte restarte integrasjonspunktet.
+Denne typen konfigurasjon vil gis ved propertyfiler eller oppstartsparametere til Java VM. I de tilfellene der propertyfiler brukes kan verdiene endres, uten omstart av integrasjonspunkt.
 
 ### nøkler og oppstart av integrasjonspunkt
 
