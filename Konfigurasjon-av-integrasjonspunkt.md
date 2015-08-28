@@ -25,12 +25,11 @@ Integrasjonspunktet startes slk
 
 > java -jar -Dprivatekeyalias=987464291 -Dkeystorelocation=test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
 
-Tjenestene gjæres tilgjengelig på følgende URLer 
-
-* http://localhost:9090/noarkExchange
-* http://localhost:9090/receive
-* http://localhost:9091/noarkExchange
-* http://localhost:9091/receive
+|parameter|betydning|
+|---|---|
+|privatekeyalias | alias for privatnøkkelen i oppgitt keystore |
+|privatekeylocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet |
+|privatekeypassword | passord for privatnøkkel |
 
 Integrasjonspunktet loggfører viktige hendelser, og disse gjøres tilgjengelig via et REST grensesnitt.
 http://localhost:9090/api/eventLog/event
