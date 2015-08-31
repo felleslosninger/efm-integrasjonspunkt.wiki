@@ -6,11 +6,7 @@ Det som er felles av konfigurasjon ønskes skal være sentralisert slik at det k
 En mulighet vi ser på for sentralisert konfigurasjon er å bruke en tjeneste som heter Eureka fra Netflix.
 
 ### Eureka
-Eureka er en teknologi som brukes for at klienter skal kunne kommunisere med tjenester uten å kjenne til deres faktiske IP-adresse og portnummer.
-
-Eureka består av en eller flere dedikerte Eureka servere. Tjenester registrere seg hos dem for å angi hvordan de kan nås. Når en klient ønsker å kommunisere med en tjeneste kontakter den Eureka serveren og får den informasjonen som er registrert av tjenesten.
-
-Eureka serveren holder styr på hvilke tjenester som er registrert til en hver tid, men tjenester som er registrert er selv ansvarlig for å fornye registreringen. Ellers forsvinner de fra Eureka serveren.
+Vi har evaluert Eureka til konfigurasjon av tjenester integrasjonspunktet benytter og kommet til konklusjon av at den ikke passer vårt bruk. Se [Eureka evaluering](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Eureka-evaluering) for mer informasjon.
 
 ## Lokal konfigurasjon
 Lokal konfigurasjon dreier seg om det som er spesifikt for organisasjonen. Dette vil blant annet omfatte sertifikater, brukernavn og passord.
