@@ -1,0 +1,15 @@
+# Testmiljø
+
+(in progress)
+
+#### IP-adresse: 10.243.200.51
+
+Difi_Integrasjonspunkt 1
+
+http://10.243.200.51:8098/noarkExchange  
+http://10.243.200.51:8098/receive
+
+Difi_Integrasjonspunkt 2
+
+http://10.243.200.51:8099/noarkExchange  
+http://10.243.200.51:8099/receive
