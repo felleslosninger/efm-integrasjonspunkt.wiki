@@ -1,3 +1,11 @@
+Eureka er en teknologi som brukes for at klienter skal kunne kommunisere med tjenester uten å kjenne til deres faktiske IP-adresse og portnummer.
+
+Eureka består av en eller flere dedikerte Eureka servere. Tjenester registrere seg hos dem for å angi hvordan de kan nås. Når en klient ønsker å kommunisere med en tjeneste kontakter den Eureka serveren og får den informasjonen som er registrert av tjenesten.
+
+Eureka serveren holder styr på hvilke tjenester som er registrert til en hver tid, men tjenester som er registrert er selv ansvarlig for å fornye registreringen. Ellers forsvinner de fra Eureka serveren.
+
+## Fremgangsmåte
+
 Eureka serveren ble installert som en applikasjon i en Tomcat kontainer. Vi konfigurerte opp adresseregisteret til å registrere seg selv i Eureka serveren. Deretter fikk vi Integrasjonspunktet til å koble seg opp mot Eureka serveren for å hente IP adresse og port til adresseregisteret.
 
 ## Eureka til dynamisk konfigurasjon
