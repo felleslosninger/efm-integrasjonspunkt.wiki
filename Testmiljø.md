@@ -4,6 +4,10 @@
 
 #### IP-adresse: 10.243.200.51
 
+Adresse-Register
+
+http://10.243.200.51:8097/certificates
+
 Difi_Integrasjonspunkt 1
 
 http://10.243.200.51:8098/noarkExchange  
