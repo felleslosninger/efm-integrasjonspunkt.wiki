@@ -3,7 +3,7 @@ Noe konfigurasjon av integrasjonspunkt er felles for alle integrasjonspunkt og n
 ## Felles konfigurasjon
 Det som er felles av konfigurasjon ønskes skal være sentralisert slik at det kun er et sted man behøver å oppdatere dersom det skjer endringer. Det som er felles for alle integrasjonspunkt vil være ting som IP-adresse og portnummer for tjenester som Adresseregisteret og Altinn formidlingstjeneste. Dette er viktig for at integrasjonspunktene skal være enkelt for organisasjoner å forvalte.
 
-En mulighet vi ser på for sentralisert konfigurasjon er å bruke en tjeneste som heter Eureka fra Netflix.
+En mulighet vi så på for sentralisert konfigurasjon er å bruke en tjeneste som heter Eureka fra Netflix.
 
 ### Eureka
 Vi har evaluert Eureka til konfigurasjon av tjenester integrasjonspunktet benytter og kommet til konklusjon av at den ikke passer vårt bruk. Se [Eureka evaluering](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Eureka-evaluering) for mer informasjon.
