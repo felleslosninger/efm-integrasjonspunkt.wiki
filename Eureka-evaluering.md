@@ -15,3 +15,5 @@ Hvis vi på et tidspunkt deler opp integrasjonspunktet til å bestå av flere mi
 
 ## Eureka og overvåking av integrasjonspunkter
 Spring Boot bruker Eureka til å oppdage og registrere metrikker fra registrerte applikasjoner. Her ser vi en umiddelbar gevinst på bruk av Eureka. Eureka brukes da indirekte via Spring Boot. Det er enkelt og krever minimalt med innsats til å få overvåking av integrasjonspunktene.
+
+Se [Integrasjonspunkt monitorering](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/tree/master/monitorering) for mer informasjon.
