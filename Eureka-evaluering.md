@@ -4,7 +4,7 @@ Eureka består av en eller flere dedikerte Eureka servere. Tjenester registrere 
 
 Eureka serveren holder styr på hvilke tjenester som er registrert til en hver tid, men tjenester som er registrert er selv ansvarlig for å fornye registreringen. Ellers forsvinner de fra Eureka serveren.
 
-## Fremgangsmåte
+## Vårt oppsett
 
 Eureka serveren ble installert som en applikasjon i en Tomcat kontainer. Vi konfigurerte opp adresseregisteret til å registrere seg selv i Eureka serveren. Deretter fikk vi Integrasjonspunktet til å koble seg opp mot Eureka serveren for å hente IP adresse og port til adresseregisteret.
 
