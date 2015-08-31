@@ -9,7 +9,7 @@ Eureka serveren holder styr på hvilke tjenester som er registrert til en hver t
 Eureka serveren ble installert som en applikasjon i en Tomcat kontainer. Vi konfigurerte opp adresseregisteret til å registrere seg selv i Eureka serveren. Deretter fikk vi Integrasjonspunktet til å koble seg opp mot Eureka serveren for å hente IP adresse og port til adresseregisteret.
 
 ## Eureka til dynamisk konfigurasjon
-Vi så for oss at Eureka kan bidra med dynamisk konfigurasjon av det som vil være felles for integrasjonspunktene. Men de vi innså er at for å få full glede av Eureka til dynamisk konfigurasjon må vi ha kontroll over tjenestene slik at de selv kan registrere seg i Eureka. For pilotens del har vi kontroll over adresseregisteret ettersom det er vår mock implementasjon av den, vi vet ikke hvordan det vil være seg med adresseregisteret i fremtiden. Altinn som vi integrerer med har vi ikke kontroll over, så det vil ikke være naturlig å bruke Eureka der.
+Vi så for oss at Eureka kan bidra med dynamisk konfigurasjon av det som vil være felles for integrasjonspunktene. Men de vi innså er at for å få full glede av Eureka til dynamisk konfigurasjon må vi ha kontroll over tjenestene slik at de selv kan registrere seg i Eureka. For pilotens del har vi kontroll over adresseregisteret ettersom det er vår mock implementasjon av den. Vi vet ikke hvordan det vil være seg med adresseregisteret i fremtiden. Altinn som vi integrerer med har vi ikke kontroll over, så det vil ikke være naturlig å bruke Eureka der.
 
 Hvis vi på et tidspunkt deler opp integrasjonspunktet til å bestå av flere mikrotjenester kan det være fordelaktig å bruke Eureka mellom disse.
 
