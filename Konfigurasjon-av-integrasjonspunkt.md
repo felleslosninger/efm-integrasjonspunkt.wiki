@@ -12,7 +12,7 @@ Endepunkter til webtjenester som er en del av DIFI sin infrastruktur (Adressereg
 
 Endepunkter til eksterne tjenester, utenfor DIFI sin infrastruktur skal være en del av felles konfigurasjon.  
 
-Integrasjonspunktet har følgende parametere 
+##Integrasjonspunktets parametere 
 
 |parameter|betydning|kategori|Leses fra|
 |---|---|----|---|
