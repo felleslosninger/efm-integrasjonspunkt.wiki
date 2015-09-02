@@ -15,7 +15,7 @@ Endepunkter til eksterne tjenester, utenfor DIFI sin infrastruktur skal være en
 Integrasjonspunktet har følgende parametere 
 
 |parameter|betydning|kategori|
-|---|---|
+|---|---|----|
 |privatekeyalias | alias for privatnøkkelen i oppgitt keystore | lokal | 
 |privatekeylocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet | lokal|
 |privatekeypassword | passord for privatnøkkel | lokal |
