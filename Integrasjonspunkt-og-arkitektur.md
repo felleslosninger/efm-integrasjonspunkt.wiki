@@ -1,6 +1,7 @@
 ## Bakgrunn
 
-Integrasjonspunktet skal håndtere dokumenter av ulik størrelse. Vi antar at dokumenter på flere hundre megabyte ikke er uvanlig i meldingsutvekslingen. Operasjonene som integrasjonspunktet gjør på disse dokumentene er IO og CPU krevende. Det er derfor utfordrende å garantere stabil drift i et driftsmiljø som ikke er kjent for DIFI. 
+Vi antar at nødvendig datakraft for integrasjonspunktet vil variere mye fra virksomhet til virksomhet. 
+Integrasjonspunktet skal også håndtere dokumenter av ulik størrelse. Vi antar at dokumenter på flere hundre megabyte ikke er uvanlig i meldingsutvekslingen. Operasjonene som integrasjonspunktet gjør på disse dokumentene er IO og CPU krevende. Det er derfor utfordrende å garantere stabil drift i et driftsmiljø som ikke er kjent for DIFI. 
 
 Siden IT Kompetansen er varierende i de deltagende virksomhetene er det også en forutsetning at integrasjonspunktet skal driftes med minimal innsats og kompetanse virksomheten. 
    
