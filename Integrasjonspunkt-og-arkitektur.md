@@ -1,3 +1,9 @@
+## Oversikt
+
+Diagrammet under viser alle deltagende komponenter 
+
+![](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/blob/master/documetation/models/Images/overview.png?raw=true)
+
 ## Bakgrunn
 
 Vi antar at nødvendig datakraft for integrasjonspunktet vil variere mye fra virksomhet til virksomhet. 
