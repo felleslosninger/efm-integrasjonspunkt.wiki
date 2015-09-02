@@ -14,17 +14,10 @@ Endepunkter til eksterne tjenester, utenfor DIFI sin infrastruktur skal være en
 
 ##Integrasjonspunktets parametere 
 
-|parameter|betydning|kategori|Leses fra|
+|parameter|betydning|kategori|
 |---|---|----|---|
-|privatekeyalias | alias for privatnøkkelen i oppgitt keystore | lokal | Java VM arg|
+|privatekeyalias | alias for privatnøkkelen i oppgitt keystore | lokal, Java VM arg|
 |privatekeylocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet | lokal| Java VM arg|
-|privatekeypassword | passord for privatnøkkel | lokal | Java VM arg|
+|privatekeypassword | passord for privatnøkkel | lokal, Java VM arg|
 |noarksystem.endpointURL|endepunkt til Sak/arkivløsning sin NOARK webtjeneste|lokal| integrasjonspunkt.properties |
-|spring.boot.admin.url|URL til DIFI sin monitorieringstjeneste|felles| integrasjonspunkt.properties|
-
-
-Integrasjonspunktet startes slik
-
-> java -jar -Dprivatekeyalias=987464291 -Dkeystorelocation=test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
-
-
+|spring.boot.admin.url|URL til DIFI sin monitorieringstjeneste|felles| lokal, integrasjonspunkt.properties |
