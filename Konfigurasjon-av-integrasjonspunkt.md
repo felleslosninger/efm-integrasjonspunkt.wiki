@@ -1,23 +1,16 @@
-Noe konfigurasjon av integrasjonspunkt er felles for alle integrasjonspunkt og noe vil være individuelt og spesifikt for den enkelte organisasjon.
+I piloten har vi testet ut Netflix sit bibliotek Archaius (https://github.com/Netflix/archaius) som er basert på Apache sitt commons configuration bibliotek (http://commons.apache.org/proper/commons-configuration/) Dette gjør integrasjonspunktet i stand til å lese både lokal og delt konfigurasjon under kjøring uten omstart a prosesser.
 
-## Felles konfigurasjon
-Det som er felles av konfigurasjon ønskes skal være sentralisert slik at det kun er et sted man behøver å oppdatere dersom det skjer endringer. Det som er felles for alle integrasjonspunkt vil være ting som IP-adresse og portnummer for tjenester som Adresseregisteret og Altinn formidlingstjeneste. Dette er viktig for at integrasjonspunktene skal være enkelt for organisasjoner å forvalte.
+##Bakgrunn 
 
-En mulighet vi så på for sentralisert konfigurasjon er å bruke en tjeneste som heter Eureka fra Netflix.
+Integrasjonspunktet må konfigureres for hver installasjon. Noen parametere vil være lokale som for eksempel fillokasjon for virksomhetssertifikat og endepunkt for NOARK webtjeneste. Andre parametere vil være felles for alle integrasjonspunkt, for eksempel URL til Altinn sin webtjeneste. 
 
-### Eureka
+Endepunkter til webtjenester som er en del av DIFI sin infrastruktur (Adresseregister, Adminserver) skal ikke være en del av konfigurasjonen. Disse tjenestene vil registrere seg selv med DIFI sin Eureka server ved oppstart. 
+
 Vi har evaluert Eureka til konfigurasjon av tjenester integrasjonspunktet benytter og kommet til konklusjon av at den ikke passer vårt bruk. Se [Eureka evaluering](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Eureka-evaluering) for mer informasjon.
 
-## Lokal konfigurasjon
-Lokal konfigurasjon dreier seg om det som er spesifikt for organisasjonen. Dette vil blant annet omfatte sertifikater, brukernavn og passord.
+Endepunkter til eksterne tjenester, utenfor DIFI sin infrastruktur skal være en del av felles konfigurasjon.  
 
-Denne typen konfigurasjon vil gis ved propertyfiler eller oppstartsparametere til Java VM. I de tilfellene der propertyfiler brukes kan verdiene endres, uten omstart av integrasjonspunkt.
-
-### nøkler og oppstart av integrasjonspunkt
-
-Integrasjonspunktet trenger tilgang til et virksomhetssertifikat i en Java Key Store (JKS) på lokalt filsystem. Oppstartsparametere brukes for å bestemme lokasjon, passord og alias for privatnøkkelen.  
- 
-Integrasjonspunktet startes slk
+Integrasjonspunktet startes slik
 
 > java -jar -Dprivatekeyalias=987464291 -Dkeystorelocation=test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
 
@@ -26,6 +19,3 @@ Integrasjonspunktet startes slk
 |privatekeyalias | alias for privatnøkkelen i oppgitt keystore |
 |privatekeylocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet |
 |privatekeypassword | passord for privatnøkkel |
-
-Integrasjonspunktet loggfører viktige hendelser, og disse gjøres tilgjengelig via et REST grensesnitt.
-http://localhost:9090/api/eventLog/event
