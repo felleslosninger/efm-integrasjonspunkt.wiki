@@ -17,7 +17,7 @@ Endepunkter til eksterne tjenester, utenfor DIFI sin infrastruktur skal være en
 |parameter|betydning|kategori|
 |---|---|----|---|
 |privatekeyalias | alias for privatnøkkelen i oppgitt keystore | lokal, Java VM arg|
-|privatekeylocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet | lokal| Java VM arg|
+|privatekeylocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet | lokal, Java VM arg|
 |privatekeypassword | passord for privatnøkkel | lokal, Java VM arg|
 |noarksystem.endpointURL|endepunkt til Sak/arkivløsning sin NOARK webtjeneste|lokal| integrasjonspunkt.properties |
 |spring.boot.admin.url|URL til DIFI sin monitorieringstjeneste|felles| lokal, integrasjonspunkt.properties |
