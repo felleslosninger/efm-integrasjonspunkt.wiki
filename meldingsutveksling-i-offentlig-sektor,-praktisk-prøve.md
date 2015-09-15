@@ -43,10 +43,9 @@ I et typisk utviklingsmiljø vil man sette opp to integrasjonspunkt (se tegning)
 
 
 
-> java -jar -Dprivatekeylocation=987464291 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
+> java -jar -Dprivatekeyalias=987464291 -Dprivatekeyloacation=src/main/resources/test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
 
-
-> java -jar -Dprivatekeylocation=974720760 -Dprivatekeyloacation=test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
+> java -jar -Dprivatekeyalias=974720760 -Dprivatekeyloacation=src/main/resources/test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
 
 Tjenestene til integrasjonspunktet blir  gjort tilgjengelig på følgende URLer 
 
