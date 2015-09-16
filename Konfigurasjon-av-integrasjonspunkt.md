@@ -16,7 +16,7 @@ Konfigurasjon leses fra fire kilder;
 |privatekeyalias | alias for privatnøkkelen i oppgitt keystore | Java VM arg|
 |keystorelocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet | Java VM arg|
 |privatekeypassword | passord for privatnøkkel | Java VM arg|
-|noarksystem.endpointURL|endepunkt til Sak/arkivløsning sin NOARK webtjeneste|lokal| integrasjonspunkt.properties |
+|noarksystem.endpointURL|endepunkt til Sak/arkivløsning sin NOARK webtjeneste| integrasjonspunkt.properties |
 |adresseregister.endPointURL | URL til endepunkt for adresseregister eks (http://10.243.200.51:9999/) |integrasjonspunkt.properties|
 |altinn.streamingservice.url | URL til endepunkt for nedlasting i Altinn |integrasjonspunkt.properties|
 |altinn.brokerservice.url | URL til endepunkt for medlingsutveksling i Altinn |integrasjonspunkt.properties|
