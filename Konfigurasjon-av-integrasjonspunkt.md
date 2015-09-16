@@ -4,10 +4,10 @@ Integrasjonspunktet må konfigureres for hver installasjon. Noen parametere vil 
 
 Konfigurasjon leses fra fire kilder;
 
-- application.properties - teknisk konfigurasjon som eureka, server, ASCI-Banner osv. En lokal installasjon skal aldri behøve å endre dette. 
+- application.properties - teknisk konfigurasjon som eureka, server, ASCI-Banner osv. En lokal installasjon skal aldri behøve å endre dette. Denne filen er pakket inn i applikasjonen.
 - System. (-D) opsjoner satt når VMen startes opp. Sensitive opplysninger som keystore lokasjon og brukernavn/passord settes her
-- integrasjonspunkt.properties som er pakket inn i installasjonen. Her ligger defaultverdier fra DIFI. 
-- integrasjonspunkt-local.properties som overstyrer konfigurasjon fra overnevnte kilder.
+- integrasjonspunkt.properties - Her ligger defaultverdier fra DIFI. Denne filen er pakket inn i applikasjonen.
+- integrasjonspunkt-local.properties - Overstyrer konfigurasjon fra overnevnte kilder. Denne filen ligger i oppstartsmappen til integrasjonspunktet 
 
 ##Integrasjonspunktets parametere 
 
