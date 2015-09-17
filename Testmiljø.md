@@ -17,3 +17,7 @@ Difi_Integrasjonspunkt 2
 
 http://10.243.200.51:8099/noarkExchange  
 http://10.243.200.51:8099/receive
+
+Monitorering (Spring Admin UI)
+
+http://10.243.200.51:8090
