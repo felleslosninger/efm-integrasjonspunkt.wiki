@@ -1,13 +1,14 @@
 + [Hvordan starter jeg tjenestene på Test-serveren](#drift)
 + [Hva er URL'ene til tjenestene](#applikasjoner)
-***
+
+---
 
 (in progress)
 
 <a name="drift">
 ### Drift av tjenestene på Test-serveren
 
-*Adresseregister*
+**Adresseregister**
 
 ```shell
 $ cd /home/miif/github_source/meldingsutveksling-mellom-offentlige-virksomheter/adresseregister-web
@@ -16,7 +17,11 @@ $ ./start-adresseregister.sh
 
 Start-scriptet bygger Adresseregisteret (kun dersom jar-filen mangler), bygger et Docker-image og starter den og til slutt legger scriptet inn automatisk to standard sertifikater (de samme som er forklart i installasjonsguiden).
 
-*Monitorering*
+**Integrasjonspunkt 1 og 2**
+
+Her kommer det snart noe veldig smart.
+
+**Monitorering**
 
 ```shell
 $ cd /home/miif/github_source/meldingsutveksling-mellom-offentlige-virksomheter/monitorering
