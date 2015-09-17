@@ -7,12 +7,23 @@
 <a name="drift">
 ### Drift av tjenestene på Test-serveren
 
-Adresseregister
+*Adresseregister*
 
 ```shell
 $ cd /home/miif/github_source/meldingsutveksling-mellom-offentlige-virksomheter/adresseregister-web
 $ ./start-adresseregister.sh
 ```
+
+Start-scriptet bygger Adresseregisteret (kun dersom jar-filen mangler), bygger et Docker-image og starter den og til slutt legger scriptet inn automatisk to standard sertifikater (de samme som er forklart i installasjonsguiden).
+
+*Monitorering*
+
+```shell
+$ cd /home/miif/github_source/meldingsutveksling-mellom-offentlige-virksomheter/monitorering
+$ ./start-monitor-linux.sh
+```
+
+Start-scriptet håndterer to tilhørende moduler: "eureka" og "monitorering". Først bygges begge modulene (kun dersom jar-filene mangler), deretter bygges to lenkede Docker-image og til slutt starter dem. Deretter kan du aksessere tjenesten via linken i oversikten under.
 
 <a name="applikasjoner">
 ### Applikasjoner
