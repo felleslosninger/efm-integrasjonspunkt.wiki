@@ -25,6 +25,13 @@ Integrasjonspunktene bygges av og startes av Jenkins. Ved normal drift av test-s
 $ cd && ./deploy-integrasjonspunkt.sh
 ```
 
+Deployment-scriptet utfører flere steg:
+
+1. Stopp Integrasjonspunkt-endepunktene (dvs Docker-containerne) dersom de kjører
+2. Oppretter filen integrasjonspunkt-local.properties og legger inn et organisasjonsnummer (en for hvert endepunkt som scriptet bygger).
+3. Sletter gamle foreldede Docker-imager og de gamle containerene.
+4. Bygger nye image og starter dem i nye containere.
+
 **Monitorering**
 
 ```shell
