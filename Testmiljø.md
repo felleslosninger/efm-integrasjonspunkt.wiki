@@ -9,8 +9,10 @@
 
 Adresseregister
 
-`$ cd /home/miif/github_source/meldingsutveksling-mellom-offentlige-virksomheter/adresseregister-web
-$ ./start-adresseregister.sh`
+```shell
+$ cd /home/miif/github_source/meldingsutveksling-mellom-offentlige-virksomheter/adresseregister-web
+$ ./start-adresseregister.sh
+```
 
 <a name="applikasjoner">
 ### Applikasjoner
