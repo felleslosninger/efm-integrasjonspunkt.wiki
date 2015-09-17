@@ -19,7 +19,11 @@ Start-scriptet bygger Adresseregisteret (kun dersom jar-filen mangler), bygger e
 
 **Integrasjonspunkt 1 og 2**
 
-Her kommer det snart noe veldig smart.
+Integrasjonspunktene bygges av og startes av Jenkins. Ved normal drift av test-serveren skal det derfor kun være nødvendig å kjøre et vanlig bygg. Dersom du likevel har behov for å enten starte dem manuelt eller å debugge, kan du trigge start-scriptet til Jenkins:
+
+```shell
+$ cd && ./deploy-integrasjonspunkt.sh
+```
 
 **Monitorering**
 
