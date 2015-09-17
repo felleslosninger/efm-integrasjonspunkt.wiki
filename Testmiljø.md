@@ -1,5 +1,6 @@
-+ [Hvordan starter tjenestene på Test-serveren](#drift)
++ [Hvordan starter jeg tjenestene på Test-serveren](#drift)
 + [Hva er URL'ene til tjenestene](#applikasjoner)
+***
 
 (in progress)
 
@@ -8,6 +9,7 @@
 
 Adresseregister
 
+`$ cd /home/miif/github_source/meldingsutveksling-mellom-offentlige-virksomheter/adresseregister-web`
 `$ ./start-adresseregister.sh`
 
 <a name="applikasjoner">
