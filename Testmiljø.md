@@ -1,10 +1,19 @@
-
++ [Hvordan starter tjenestene på Test-serveren](#drift)
++ [Hva er URL'ene til tjenestene](#applikasjoner)
 
 (in progress)
 
+<a name="drift">
+### Drift av tjenestene på Test-serveren
+
+Adresseregister
+
+`$ ./start-adresseregister.sh`
+
+<a name="applikasjoner">
 ### Applikasjoner
 
-##### IP-adresse: 10.243.200.51
+##### Test-server IP-adresse: 10.243.200.51
 
 Adresseregister
 
