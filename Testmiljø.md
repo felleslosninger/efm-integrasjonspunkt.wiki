@@ -5,6 +5,29 @@
 
 (in progress)
 
+<a name="applikasjoner">
+### Applikasjoner
+
+##### Test-server IP-adresse: 10.243.200.51
+
+Adresseregister
+
+http://10.243.200.51:9999/certificates
+
+Difi_Integrasjonspunkt 1 (org-nummer 910075918)
+
+http://10.243.200.51:8098/noarkExchange  
+http://10.243.200.51:8098/receive
+
+Difi_Integrasjonspunkt 2 (org-nummer 910077473)
+
+http://10.243.200.51:8099/noarkExchange  
+http://10.243.200.51:8099/receive
+
+Monitorering (Spring Admin UI)
+
+http://10.243.200.51:8090
+
 <a name="drift">
 ### Drift av tjenestene på Test-serveren
 
@@ -40,26 +63,3 @@ $ ./start-monitor-linux.sh
 ```
 
 Start-scriptet håndterer to tilhørende moduler: "eureka" og "monitorering". Først bygges begge modulene (kun dersom jar-filene mangler), deretter bygges to lenkede Docker-image og til slutt starter dem. Deretter kan du aksessere tjenesten via linken i oversikten under.
-
-<a name="applikasjoner">
-### Applikasjoner
-
-##### Test-server IP-adresse: 10.243.200.51
-
-Adresseregister
-
-http://10.243.200.51:9999/certificates
-
-Difi_Integrasjonspunkt 1
-
-http://10.243.200.51:8098/noarkExchange  
-http://10.243.200.51:8098/receive
-
-Difi_Integrasjonspunkt 2
-
-http://10.243.200.51:8099/noarkExchange  
-http://10.243.200.51:8099/receive
-
-Monitorering (Spring Admin UI)
-
-http://10.243.200.51:8090
