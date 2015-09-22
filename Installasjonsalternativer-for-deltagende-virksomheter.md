@@ -12,11 +12,11 @@ Fordeler
 
 * Minimal jobb for organisasjonen sin driftsavdeling under installasjon
 * Færre komponenter gir færre feilkilder
- 
+* Alle applikasjoner som administreres av Deploy Manager samt Deploy Manager selv, oppdateres automatisk.
+
 Ulemper
 
-* DIFI har ikke kontroll over miljøet rundt integrasjonspunktet. Egenskaper som Javaversjon, versjon og type av operativsystem, hvor mye minne Javaprosessen får tildelt og strategi andre Java VM parametere blir overlatt til organisasjonens driftsavdeling. Dette kan føre til ikke optimal drift.    
-* Det er en manuell prosess å oppdatere deployment manager 
+* DIFI har ikke kontroll over miljøet rundt integrasjonspunktet. Egenskaper som Javaversjon, versjon og type av operativsystem, hvor mye minne Javaprosessen får tildelt og strategi andre Java VM parametere blir overlatt til organisasjonens driftsavdeling. Dette kan føre til ikke optimal drift.
 
 # Docker 
 
@@ -31,6 +31,7 @@ Ulemper
 
 * Per 11. August 2015 er ikke Docker like godt støttet i Windows som på Javaplattform. 
 * Organisasjonen må ha kunnskap om drift av Docker
+* **Løser ikke utfordringen med automatisk oppdateringer**
 
 # Drift i Java Enterprise Edition container
 
