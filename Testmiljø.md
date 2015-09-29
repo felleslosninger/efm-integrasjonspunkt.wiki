@@ -10,27 +10,16 @@
 
 ##### Test-server IP-adresse: 10.243.200.51
 
-| Applikasjon   | Port | URL          | Annet |
-|---------------|------|--------------|-------|
-|Adresseregister|9999  |/certificates |Difi Integrasjonspunkt 1 (org-nummer 910075918)|
 
-Adresseregister
-
-http://10.243.200.51:9999/certificates
-
-Difi_Integrasjonspunkt 1 (org-nummer 910075918)
-
-http://10.243.200.51:8098/noarkExchange  
-http://10.243.200.51:8098/receive
-
-Difi_Integrasjonspunkt 2 (org-nummer 910077473)
-
-http://10.243.200.51:8099/noarkExchange  
-http://10.243.200.51:8099/receive
-
-Monitorering (Spring Admin UI)
-
-http://10.243.200.51:8090
+| Applikasjon            | Port | URL          | Annet           |
+|------------------------|------|--------------|-----------------|
+|Adresseregister         |9999  |/certificates |                 |
+|Difi Integrasjonspunkt 1|8098  |/noarkExchange|Org.nr: 910075918|
+|                        |      |/receive      |                 |
+|Difi Integrasjonspunkt 2|8099  |/noarkExchange|Org.nr: 911077473|
+|                        |      |/receive      |                 |
+|Monitoring              |8090  |              |Spring Admin UI  |
+|Deploy Manager          |8097  |              |                 |
 
 <a name="drift">
 ### Drift av tjenestene på Test-serveren
