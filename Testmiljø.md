@@ -19,7 +19,9 @@
 |Difi Integrasjonspunkt 2|8099  |/noarkExchange|Org.nr: 911077473|
 |                        |      |/receive      |                 |
 |Monitoring              |8090  |              |Spring Admin UI  |
-|Deploy Manager          |8097  |              |                 |
+|Deploy Manager           |9000  |              |                 |
+|Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760|
+|                         |      |/receive      |                 |
 
 <a name="drift">
 ### Drift av tjenestene på Test-serveren
