@@ -24,7 +24,7 @@
 |                         |      |/receive      | |
 
 <a name="drift">
-### Drift av tjenestene på Test-serveren
+### Drift av Adresseregister og Integrasjonspunkt på test-serveren
 
 **Adresseregister**
 
@@ -58,3 +58,18 @@ $ ./start-monitor-linux.sh
 ```
 
 Start-scriptet håndterer to tilhørende moduler: "eureka" og "monitorering". Først bygges begge modulene (kun dersom jar-filene mangler), deretter bygges to lenkede Docker-image og til slutt starter dem. Deretter kan du aksessere tjenesten via linken i oversikten under.
+
+###Drift av Deployment Manager på test-server
+Deploy av Deployment Manager (DM) går automatisk når kode pushes til Github.
+Jenkins detekterer at det er ny kode på master-branchen og bygger. Ved vellykket bygg kopierer Jenkins filen over til test-serveren med kommandoen
+```
+scp $WORKSPACE/deploy-manager/target/deploy-manager-${POM_VERSION}.jar maintainer@[IP til test-serveren]:/home/miif/builds/deploymanager
+```
+Deretter kjøres scriptet /home/miif/deploy-manager-test.sh med tilgang til root. Dette skriptet stanser kjørende versjon av DM og starter den nye.
+
+Når DM starter, vil den sjekke versjon på siste produksjonssatte Integrasjonspunkt, og eventuelt laste ned før det startes opp. For å sjekke at Integrasjonspunktet har startet, kan man åpne adressen
+```
+[IP til testserver]:8097/receive
+```
+
+Dokumentasjon av [Deploy Manager ligger her](https://github.com/difi/difi-deploy-manager/wiki)
