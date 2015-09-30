@@ -1,5 +1,6 @@
 + [Hvordan starter jeg tjenestene på Test-serveren](#drift)
 + [Hva er URL'ene til tjenestene](#applikasjoner)
++ [Dokumentasjon av Deploy Manager](https://github.com/difi/difi-deploy-manager/wiki)
 
 ---
 
@@ -72,4 +73,4 @@ Når DM starter, vil den sjekke versjon på siste produksjonssatte Integrasjonsp
 [IP til testserver]:8097/receive
 ```
 
-Dokumentasjon av [Deploy Manager ligger her](https://github.com/difi/difi-deploy-manager/wiki)
+Dokumentasjon av [Deploy Manager](https://github.com/difi/difi-deploy-manager/wiki)
