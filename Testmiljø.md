@@ -14,15 +14,16 @@
 
 | Applikasjon             | Port | URL          | Annet |
 |-------------------------|------|--------------|-------|
-|Adresseregister          |9999  |/certificates | |
+|Nexus (docker, oss)      |8081  |              |See nexus documentation |
+|Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760 |
+|                         |      |/receive      | |
 |Difi Integrasjonspunkt 1 |8098  |/noarkExchange|Org.nr: 910075918 |
 |                         |      |/receive      | |
 |Difi Integrasjonspunkt 2 |8099  |/noarkExchange|Org.nr: 911077473 |
 |                         |      |/receive      | |
 |Monitoring               |8090  |              |Spring Admin UI |
 |Deploy Manager           |9000  |              |404 - health check not added yet|
-|Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760 |
-|                         |      |/receive      | |
+|Adresseregister          |9999  |/certificates | |
 
 <a name="drift">
 ### Drift av Adresseregister og Integrasjonspunkt på test-serveren
