@@ -14,7 +14,7 @@
 
 | Applikasjon             | Port | URL          | Annet |
 |-------------------------|------|--------------|-------|
-|Nexus (docker, oss)      |8081  |              |See nexus documentation |
+|Nexus (open source)      |8081  |              |See nexus documentation |
 |Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760 |
 |                         |      |/receive      | |
 |Difi Integrasjonspunkt 1 |8098  |/noarkExchange|Org.nr: 910075918 |
