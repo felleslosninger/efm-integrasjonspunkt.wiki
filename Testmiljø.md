@@ -11,7 +11,6 @@
 
 ##### Test-server IP-adresse: 10.243.200.51
 
-
 | Applikasjon             | Port | URL          | Annet |
 |-------------------------|------|--------------|-------|
 |Nexus (open source)      |8081  |              |See nexus documentation |
