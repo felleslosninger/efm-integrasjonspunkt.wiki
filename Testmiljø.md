@@ -37,6 +37,11 @@ $ ./start-adresseregister.sh
 
 Start-scriptet bygger Adresseregisteret (kun dersom jar-filen mangler), bygger et Docker-image og starter den og til slutt legger scriptet inn automatisk to standard sertifikater (de samme som er forklart i installasjonsguiden).
 
+**Nexus**
+Nexus Open Source er installert på Deploy Manager. Formålet med serveren er å teste nedlasting og restart som foretas av Deploy Manager.
+
+Nexus er installert i et Docker-image som hentes fra https://hub.docker.com/r/sonatype/nexus/ 
+
 **Integrasjonspunkt 1 og 2**
 
 Integrasjonspunktene bygges av og startes av Jenkins. Ved normal drift av test-serveren skal det derfor kun være nødvendig å kjøre et vanlig bygg. Dersom du likevel har behov for å enten starte dem manuelt eller å debugge, kan du trigge start-scriptet til Jenkins:
