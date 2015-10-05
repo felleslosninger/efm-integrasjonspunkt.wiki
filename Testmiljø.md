@@ -11,18 +11,18 @@
 
 ##### Test-server IP-adresse: 10.243.200.51
 
-| Applikasjon             | Port | URL          | Annet |
-|-------------------------|------|--------------|-------|
-|Nexus (open source)      |8081  |              |See nexus documentation |
-|Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760 |
-|                         |      |/receive      | |
-|Difi Integrasjonspunkt 1 |8098  |/noarkExchange|Org.nr: 910075918 |
-|                         |      |/receive      | |
-|Difi Integrasjonspunkt 2 |8099  |/noarkExchange|Org.nr: 911077473 |
-|                         |      |/receive      | |
-|Monitoring               |8090  |              |Spring Admin UI |
-|Deploy Manager           |9000  |              |404 - health check not added yet|
-|Adresseregister          |9999  |/certificates | |
+| Applikasjon             | Port | URL          | Annet |Virksomhet|
+|-------------------------|------|--------------|-------|----------|
+|Nexus (open source)      |8081  |              |See nexus documentation ||
+|Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760 ||
+|                         |      |/receive      | ||
+|Difi Integrasjonspunkt 1 |8098  |/noarkExchange|Org.nr: 910075918 | Biristrand|
+|                         |      |/receive      | ||
+|Difi Integrasjonspunkt 2 |8099  |/noarkExchange|Org.nr: 911077473 | Lote|
+|                         |      |/receive      | ||
+|Monitoring               |8090  |              |Spring Admin UI ||
+|Deploy Manager           |9000  |              |404 - health check not added yet||
+|Adresseregister          |9999  |/certificates | ||
 
 <a name="drift">
 ### Drift av Adresseregister og Integrasjonspunkt på test-serveren
