@@ -3,6 +3,7 @@ Testdata
 ## Systemtestmiljø 
 
 |orgnr|altinn brukernavn|altinn passord|
+|---|---|---|
 |910075918|2411|BAKKER2|
 |910077473|2422|ROBSTAD1|
 
