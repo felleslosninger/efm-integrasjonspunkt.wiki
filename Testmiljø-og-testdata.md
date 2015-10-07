@@ -8,12 +8,10 @@ Testdata
 
 ## Testdata
  
-|orgnr|altinn brukernavn|altinn passord|
-|---|---|---|
-|910075918|2411|BAKKER2|
-|910077473|2422|ROBSTAD1|
-
----
+|organisasjon|orgnr|altinn brukernavn|altinn passord|
+|----|---|---|---|
+|Biristrand|910075918|2411|BAKKER2|
+|Lote|910077473|2422|ROBSTAD1|
 
 (in progress)
 
