@@ -1,3 +1,12 @@
+Testdata
+
+## Systemtestmiljø 
+
+|orgnr|altinn brukernavn|altinn passord|
+|910075918|2411|BAKKER2|
+|910077473|2422|ROBSTAD1|
+
+
 + [Hvordan starter jeg tjenestene på Test-serveren](#drift)
 + [Hva er URL'ene til tjenestene](#applikasjoner)
 + [Dokumentasjon av Deploy Manager](https://github.com/difi/difi-deploy-manager/wiki)
