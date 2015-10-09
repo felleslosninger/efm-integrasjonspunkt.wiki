@@ -22,6 +22,7 @@ Testdata
 
 | Applikasjon             | Port | URL          | Annet |Virksomhet|
 |-------------------------|------|--------------|-------|----------|
+|Eureka                   |8761  |              |       | |
 |Nexus (open source)      |8081  |              |See nexus documentation ||
 |Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760 ||
 |                         |      |/receive      | ||
