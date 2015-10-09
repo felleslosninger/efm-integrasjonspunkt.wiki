@@ -22,7 +22,6 @@ Testdata
 
 | Applikasjon             | Port | URL          | Annet |Virksomhet|
 |-------------------------|------|--------------|-------|----------|
-|Eureka                   |8761  |              |       | |
 |Nexus (open source)      |8081  |              |See nexus documentation ||
 |Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760 ||
 |                         |      |/receive      | ||
@@ -31,6 +30,7 @@ Testdata
 |Difi Integrasjonspunkt 2 |8099  |/noarkExchange|Org.nr: 911077473 | Lote|
 |                         |      |/receive      | ||
 |Monitoring               |8090  |              |Spring Admin UI ||
+|Eureka                   |8761  |              |       | |
 |Deploy Manager           |9000  |              |404 - health check not added yet||
 |Adresseregister          |9999  |/certificates | ||
 
