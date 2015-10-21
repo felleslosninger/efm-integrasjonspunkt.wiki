@@ -20,20 +20,21 @@ Testdata
 
 ##### Test-server IP-adresse: 10.243.200.51
 
-| Applikasjon             | Port | URL          | Annet |Virksomhet|
-|-------------------------|------|--------------|-------|----------|
-|Nexus (open source)      |8081  |              |See nexus documentation ||
-|Difi Integrasjonspunkt DM|8097  |/noarkExchange|Org.nr: 974720760 ||
-|                         |      |/receive      | ||
-|Difi Integrasjonspunkt 1 |8098  |/noarkExchange|Org.nr: 910075918 | Biristrand|
-|                         |      |/receive      | ||
-|Difi Integrasjonspunkt 2 |8099  |/noarkExchange|Org.nr: 911077473 | Lote|
-|                         |      |/receive      | ||
-|Monitoring               |8090  |              |Spring Admin UI ||
-|Eureka                   |8761  |              |       | |
-|Deploy Manager           |9000  |              |404 - health check not added yet||
-|Virk.val. server         |9998  |              |Virksomhetssertifikatvalidator server||
-|Adresseregister          |9999  |/certificates | ||
+| Applikasjon             | Port | URL            | Annet |Virksomhet|
+|-------------------------|------|----------------|-------|----------|
+|Nexus (open source)      |8081  |                |See nexus documentation ||
+|Difi Integrasjonspunkt DM|8097  |/noarkExchange  |Org.nr: 974720760 ||
+|                         |      |/receive        | ||
+|Difi Integrasjonspunkt 1 |8098  |/noarkExchange  |Org.nr: 910075918 | Biristrand|
+|                         |      |/receive        | ||
+|Difi Integrasjonspunkt 2 |8099  |/noarkExchange  |Org.nr: 911077473 | Lote|
+|                         |      |/receive        | ||
+|Monitoring               |8090  |                |Spring Admin UI ||
+|Eureka                   |8761  |                | | |
+|Deploy Manager           |9000  |/api/running    |Info om apps som kjøres av DM ||
+|                         |      |/api/remotelist |Info om apps som skal hentes ||
+|Virk.val. server         |9998  |                |Virksomhetssertifikatvalidator server||
+|Adresseregister          |9999  |/certificates   | ||
 
 <a name="drift">
 ### Drift av Adresseregister og Integrasjonspunkt på test-serveren
