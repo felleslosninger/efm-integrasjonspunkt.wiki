@@ -32,7 +32,7 @@ Testdata
 |Monitoring               |8090  |                |Spring Admin UI ||
 |Eureka                   |8761  |                | | |
 |Deploy Manager           |9000  |/api/running    |Info om apps som kjøres av DM ||
-|                         |      |/api/remotelist |Info om apps som skal hentes ||
+|                         |      |/api/remotelist |Info om apps som skal administreres av DM ||
 |Virk.val. server         |9998  |                |Virksomhetssertifikatvalidator server||
 |Adresseregister          |9999  |/certificates   | ||
 
