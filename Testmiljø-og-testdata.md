@@ -32,6 +32,7 @@ Testdata
 |Monitoring               |8090  |              |Spring Admin UI ||
 |Eureka                   |8761  |              |       | |
 |Deploy Manager           |9000  |              |404 - health check not added yet||
+|Virk.val. server         |9998  |              |Virksomhetssertifikatvalidator server||
 |Adresseregister          |9999  |/certificates | ||
 
 <a name="drift">
