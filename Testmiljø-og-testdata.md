@@ -87,7 +87,7 @@ Deretter kjøres scriptet /home/miif/deploy-manager-test.sh med tilgang til root
 
 Når DM starter, vil den sjekke versjon på siste produksjonssatte Integrasjonspunkt, og eventuelt laste ned før det startes opp. For å sjekke at Integrasjonspunktet har startet, kan man åpne adressen
 ```
-[IP til testserver]:9000/api/remotelist
+[IP til testserver]:8097/receive
 ```
 
 Dokumentasjon av [Deploy Manager](https://github.com/difi/difi-deploy-manager/wiki)
