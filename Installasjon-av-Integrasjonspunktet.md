@@ -11,6 +11,13 @@
 7. Java Keystore passord (passordet for å lese sertifikatene)
 8. Java Keystore nøkkelord (brukes for å finne riktig sertifikat i keystore)
 
+I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følgende konfigureres:
+
+* 9. URL til MSH
+* 10. Passord til MSH
+* 11. Passord til MSH
+
+
 ## Slik konfigurerer du integrasjonspunktet
 Åpne _integrasjonspunkt-local.properties_. Hvis filen ikke finnes må du opprette den. Den skal ligge i mappen man starter Integrasjonspunktet fra.
 
