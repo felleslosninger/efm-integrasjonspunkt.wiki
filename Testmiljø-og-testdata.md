@@ -27,7 +27,7 @@ Testdata
 |                         |      |/receive        | ||
 |Difi Integrasjonspunkt 1 |8098  |/noarkExchange  |Org.nr: 910075918 | Biristrand|
 |                         |      |/receive        | ||
-|Difi Integrasjonspunkt 2 |8099  |/noarkExchange  |Org.nr: 911077473 | Lote|
+|Difi Integrasjonspunkt 2 |8099  |/noarkExchange  |Org.nr: 910077473 | Lote|
 |                         |      |/receive        | ||
 |Monitoring               |8090  |                |Spring Admin UI ||
 |Eureka                   |8761  |                | | |
