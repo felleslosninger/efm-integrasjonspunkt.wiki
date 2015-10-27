@@ -30,6 +30,7 @@ Legg inn det du fant ut ovenfor på følgende sett
 
 ## Dersom du ønsker overvåking
 For at integrasjonspunktet skal kunne overvåkes må følgende parametre også settes i _integrasjonspunkt-local.properties_
+
 1. spring.boot.admin.url = _url til monitoreringsappen_
 2. spring.boot.admin.client.name = _navn i monitoreringsappen_
 3. spring.boot.admin.autoDeregistration = _angir om appen skal kunne melde seg ut automatisk_
