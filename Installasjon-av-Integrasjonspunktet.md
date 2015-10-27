@@ -1,17 +1,17 @@
 # Dette må du gjøre før du kan bruke Integrasjonspunktet
 1. Opprette en bruker til Altinn formidlingstjeneste
 
-# Dette trenger du å finne ut av
+## Dette trenger du å finne ut av
 1. Url til arkivsystemet
 2. Arkivsystem type
 3. Organisasjonsnummeret til virksomheten
 4. Brukernavn til Altinn formidlingstjeneste
 5. Passord til Altinn formidlingstjeneste
-6. Java Keystore lokasjon (filen hvor sertifikatene ligger)
+6. Java Keystore lokasjon (filen hvor sertifikatene ligger. _F. eks. crt/mykeystore.jks_)
 7. Java Keystore passord (passordet for å lese sertifikatene)
 8. Java Keystore nøkkelord (brukes for å finne riktig sertifikat i keystore)
 
-# Slik konfigurerer du integrasjonspunktet
+## Slik konfigurerer du integrasjonspunktet
 Åpne integrasjonspunkt-local.properties. Hvis filen ikke finnes må du opprette den.
 
 Legg inn det du fant ut ovenfor på følgende sett
