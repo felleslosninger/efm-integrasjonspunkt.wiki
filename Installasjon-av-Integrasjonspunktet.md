@@ -12,7 +12,7 @@
 8. Java Keystore nøkkelord (brukes for å finne riktig sertifikat i keystore)
 
 ## Slik konfigurerer du integrasjonspunktet
-Åpne integrasjonspunkt-local.properties. Hvis filen ikke finnes må du opprette den.
+Åpne _integrasjonspunkt-local.properties_. Hvis filen ikke finnes må du opprette den. Den skal ligge i mappen man starter Integrasjonspunktet fra.
 
 Legg inn det du fant ut ovenfor på følgende sett
 
@@ -28,7 +28,8 @@ Legg inn det du fant ut ovenfor på følgende sett
 ### Optional
 1. server.port = _port til integrasjonspunktet_
 
-## Parametre for sentral monitorering av Integrasjonspunktet
+## Dersom du ønsker overvåking
+For at integrasjonspunktet skal kunne overvåkes må følgende parametre også settes i _integrasjonspunkt-local.properties_
 1. spring.boot.admin.url = _url til monitoreringsappen_
 2. spring.boot.admin.client.name = _navn i monitoreringsappen_
 3. spring.boot.admin.autoDeregistration = _angir om appen skal kunne melde seg ut automatisk_
