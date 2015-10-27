@@ -24,3 +24,12 @@ Legg inn det du fant ut ovenfor på følgende sett
 6. **keystorelocation** = _det du fant ut på punkt 6_
 7. **privatekeypassword** = _det du fant ut på punkt 7_
 8. **privatekeyalias** = _det du fant ut på punkt 8_
+
+### Optional
+1. server.port = _port til integrasjonspunktet_
+
+## Parametre for sentral monitorering av Integrasjonspunktet
+1. spring.boot.admin.url = _url til monitoreringsappen_
+2. spring.boot.admin.client.name = _navn i monitoreringsappen_
+3. spring.boot.admin.autoDeregistration = _angir om appen skal kunne melde seg ut automatisk_
+4. spring.boot.admin.client.serviceUrl = _må være samme som **server.port**_
