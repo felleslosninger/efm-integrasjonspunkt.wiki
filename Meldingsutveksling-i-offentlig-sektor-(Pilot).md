@@ -1,4 +1,5 @@
 # Beskrivelse av prosjektet
+Undersøke mulighetene for meldingsutveksling mellom arkivsystemer i offentlige virksomheter.
 
 # Integrasjonspunkt
 Integrasjonspunkt er en applikasjon som kan brukes av et NOARK arkivsystem til å kommunisere med et annet NOARK arkivsystem.
