@@ -43,6 +43,10 @@ Legg inn det du fant ut ovenfor på følgende sett
 7. **privatekeypassword** = _det du fant ut på punkt 7_
 8. **privatekeyalias** = _det du fant ut på punkt 8_
 
+* 9. **msh.endpointURL**= = _det du fant ut på punkt 9_
+* 10. **msh.userName**= _det du fant ut på punkt 10_
+* 11. **msh.password**= _det du fant ut på punkt 11_
+
 ### Optional
 1. server.port = _port til integrasjonspunktet_
 
