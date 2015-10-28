@@ -1,7 +1,10 @@
 # Dette må du gjøre før du kan bruke Integrasjonspunktet
 1. Opprette en bruker til Altinn formidlingstjeneste. _Brukeren må være knyttet opp mot organisasjonsnummeret til virksomheten_
+2. Installere Java runtime environment (JRE). Minimum versjon 7. Helst versjon 8.
+3. Installere Java Cryptography Extension (JCE) for JRE versjonen fra punkt 2.
 
 ## Dette trenger du å finne ut av
+1. Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
 1. Url til arkivsystemet
 2. Arkivsystem type
 3. Organisasjonsnummeret til virksomheten
@@ -17,6 +20,13 @@ I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følge
 * 10. Passord til MSH
 * 11. Passord til MSH
 
+## Kan din organisasjon forvalte et integrasjonspunkt?
+Integrasjonspunktet er designet slik at den krever minimalt med forvaltning fra virksomheten. Likevel må man ta stilling til om driftsorganisasjonen klarer eller ønsker å forvalte integrasjonspunktet.
+
+# Installere integrasjonspunktet
+Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
+
+Konfigurer ditt arkivsystem til å sende meldinger til integrasjonspunktet.
 
 ## Slik konfigurerer du integrasjonspunktet
 Åpne _integrasjonspunkt-local.properties_. Hvis filen ikke finnes må du opprette den. Den skal ligge i mappen man starter Integrasjonspunktet fra.
