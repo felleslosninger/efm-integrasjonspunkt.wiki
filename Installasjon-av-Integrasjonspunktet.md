@@ -4,7 +4,7 @@
 3. Installere Java Cryptography Extension (JCE) for JRE versjonen fra punkt 2.
 
 ## Dette trenger du å finne ut av
-1. Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
+Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
 1. Url til arkivsystemet
 2. Arkivsystem type
 3. Organisasjonsnummeret til virksomheten
