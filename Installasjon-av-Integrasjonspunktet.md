@@ -14,12 +14,13 @@ Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
 6. Java Keystore lokasjon (filen hvor sertifikatene ligger. _F. eks. crt/mykeystore.jks_)
 7. Java Keystore passord (passordet for å lese sertifikatene)
 8. Java Keystore nøkkelord (brukes for å finne riktig sertifikat i keystore)
+9. Hvilken port integrasjonspunktet kan bruke
 
 I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følgende konfigureres:
 
-* 9. URL til MSH
-* 10. Passord til MSH
-* 11. Passord til MSH
+* A1. URL til MSH
+* A2. Passord til MSH
+* A3. Passord til MSH
 
 ## Kan din organisasjon forvalte et integrasjonspunkt?
 Integrasjonspunktet er designet slik at den krever minimalt med forvaltning fra virksomheten. Likevel må man ta stilling til om driftsorganisasjonen klarer eller ønsker å forvalte integrasjonspunktet.
@@ -42,13 +43,11 @@ Legg inn det du fant ut ovenfor på følgende sett
 6. **keystorelocation** = _det du fant ut på punkt 6_
 7. **privatekeypassword** = _det du fant ut på punkt 7_
 8. **privatekeyalias** = _det du fant ut på punkt 8_
+9. **server.port** = _port til integrasjonspunktet_
 
-* 9. **msh.endpointURL**= = _det du fant ut på punkt 9_
-* 10. **msh.userName**= _det du fant ut på punkt 10_
-* 11. **msh.password**= _det du fant ut på punkt 11_
-
-### Optional
-1. server.port = _port til integrasjonspunktet_
+* A1. **msh.endpointURL**= = _det du fant ut på punkt A1_
+* A2. **msh.userName**= _det du fant ut på punkt A2_
+* A3. **msh.password**= _det du fant ut på punkt A3_
 
 ## Dersom du ønsker overvåking
 For at integrasjonspunktet skal kunne overvåkes må følgende parametre også settes i _integrasjonspunkt-local.properties_
