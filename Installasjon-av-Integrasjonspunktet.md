@@ -2,6 +2,8 @@
 1. Opprette en bruker til Altinn formidlingstjeneste. _Brukeren må være knyttet opp mot organisasjonsnummeret til virksomheten_
 2. Installere Java runtime environment (JRE). Minimum versjon 7. Helst versjon 8.
 3. Installere Java Cryptography Extension (JCE) for JRE versjonen fra punkt 2.
+4. Opprette en JKS som inneholder virksomhetssertifikatet
+5. Laste opp virksomhetssertifikatet til _adresseregisteret_
 
 ## Dette trenger du å finne ut av
 Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
