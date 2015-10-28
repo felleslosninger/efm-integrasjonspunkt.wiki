@@ -1,5 +1,5 @@
 # Dette må du gjøre før du kan bruke Integrasjonspunktet
-1. Opprette en bruker til Altinn formidlingstjeneste _Brukeren må være knyttet opp mot organisasjonsnummeret til virksomheten_
+1. Opprette en bruker til Altinn formidlingstjeneste. _Brukeren må være knyttet opp mot organisasjonsnummeret til virksomheten_
 
 ## Dette trenger du å finne ut av
 1. Url til arkivsystemet
