@@ -53,6 +53,14 @@ Nexus Open Source er installert på Deploy Manager. Formålet med serveren er å
 
 Nexus er installert i et Docker-image som hentes fra https://hub.docker.com/r/sonatype/nexus/ 
 
+Repository må opprettes med følgende innstillinger:
+- Repository ID: difi.meldingsutveksler
+- Repository Name: Difi Meldingsutveksler
+- Repository Type: hosted
+- Provider: Maven 2
+- Repository Policy: Snapshot
+- Deployment Policy: Allow Redeploy
+
 **Integrasjonspunkt 1 og 2**
 
 Integrasjonspunktene bygges av og startes av Jenkins. Ved normal drift av test-serveren skal det derfor kun være nødvendig å kjøre et vanlig bygg. Dersom du likevel har behov for å enten starte dem manuelt eller å debugge, kan du trigge start-scriptet til Jenkins:
