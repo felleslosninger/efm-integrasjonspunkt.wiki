@@ -41,7 +41,7 @@ Dersom Java ikke er installert, eller versjonen er for gammel, [må den lastes n
 ##Installere Java Cryptography Extension (JCE)
 Dersom det er en ny versjon av Java, så my JCE installeres. Last ned JCE fra [Oracles sider](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html).
 
-Det er ikke noen enkel måte å sjekke om Java Cryptography Extension er installert. Ofte kan det enkleste være å bare laste ned og installere JCE, men om du ønsker å sjekke, kan du gå til mappen ```$JAVA_HOME/jre/lib/security og sjekke om filene ```US_export_policy.jar og ```local_policy.jar har nyere dato enn øvrige filer. Hvis datoen er lik, må du installere JCE.
+Det er ikke noen enkel måte å sjekke om Java Cryptography Extension er installert. Ofte kan det enkleste være å bare laste ned og installere JCE, men om du ønsker å sjekke, kan du gå til mappen ```$JAVA_HOME/jre/lib/security``` og sjekke om filene ```US_export_policy.jar``` og ```local_policy.jar``` har nyere dato enn øvrige filer. Hvis datoen er lik, må du installere JCE.
 
 # Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
