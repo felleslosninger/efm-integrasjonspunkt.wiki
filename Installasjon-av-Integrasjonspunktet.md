@@ -9,7 +9,7 @@
 8. Starte Deploy Manager
 9. Verifisere at alt er oppe og snurrer
 
-## Dette trenger du å finne ut av
+### Dette trenger du å finne ut av
 Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
 
 1. Url til arkivsystemet
@@ -28,7 +28,7 @@ I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følge
 * B. Passord til MSH
 * C. Passord til MSH
 
-## Kan din organisasjon forvalte et integrasjonspunkt?
+### Kan din organisasjon forvalte et integrasjonspunkt?
 Integrasjonspunktet er designet slik at den krever minimalt med forvaltning fra virksomheten. Likevel må man ta stilling til om driftsorganisasjonen klarer eller ønsker å forvalte integrasjonspunktet.
 
 ##Installere Java runtime environment (JRE)
