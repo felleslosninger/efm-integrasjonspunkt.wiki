@@ -51,9 +51,9 @@ Legg inn det du fant ut ovenfor på følgende sett
 8. **privatekeyalias** = _det du fant ut på punkt 8_
 9. **server.port** = _port til integrasjonspunktet_
 
-* A1. **msh.endpointURL**= = _det du fant ut på punkt A1_
-* A2. **msh.userName**= _det du fant ut på punkt A2_
-* A3. **msh.password**= _det du fant ut på punkt A3_
+* A1. **msh.endpointURL**= = _det du fant ut på punkt A_
+* A2. **msh.userName**= _det du fant ut på punkt B_
+* A3. **msh.password**= _det du fant ut på punkt C_
 
 ## Dersom du ønsker at Integrasjonspunktet skal overvåkes sentralt
 Sentral overvåking innebærer at status samt en del statistikk sendes sentralt. Man vil tidligere få melding om feil, og man kan i enkelte tilfeller rette feilen før den påvirker produksjonen (før en feilet melding blir savnet).
