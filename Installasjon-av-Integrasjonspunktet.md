@@ -1,5 +1,5 @@
 #Installasjonsguide for Integrasjonspunktet
-1. Installere Java runtime environment (JRE)
+1. [Installere Java runtime environment (JRE)](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#installere-java-runtime-environment-jre)
 2. [Installere Java Cryptography Extension (JCE)](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#installere-java-cryptography-extension-jce)
 3. Opprette en bruker til Altinn formidlingstjeneste
 4. Opprette en Java Key Store (JKS) som inneholder virksomhetssertifikatet
