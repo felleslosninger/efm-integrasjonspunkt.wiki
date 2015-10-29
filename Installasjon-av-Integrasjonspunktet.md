@@ -32,11 +32,11 @@ I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følge
 Integrasjonspunktet er designet slik at den krever minimalt med forvaltning fra virksomheten. Likevel må man ta stilling til om driftsorganisasjonen klarer eller ønsker å forvalte integrasjonspunktet.
 
 ##Installere Java runtime environment (JRE)
-Verifiser om Java er installert
+Verifiser at Java er installert. Må være minst versjon 1.7.0
 ```
 java -version
 ```
-[Last ned Java](http://www.markitdown.net/)
+Dersom Java ikke er installert, eller versjonen er for gammel, kan den lastes ned [her](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
 
 # Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
