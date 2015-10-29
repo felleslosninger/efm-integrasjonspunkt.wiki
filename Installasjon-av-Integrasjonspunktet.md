@@ -1,9 +1,13 @@
-# Dette må du gjøre før du kan bruke Integrasjonspunktet
-1. Opprette en bruker til Altinn formidlingstjeneste. _Brukeren må være knyttet opp mot organisasjonsnummeret til virksomheten_
-2. Installere Java runtime environment (JRE). Minimum versjon 7. Helst versjon 8.
-3. Installere Java Cryptography Extension (JCE) for JRE versjonen fra punkt 2.
+#Installasjonsguide for Integrasjonspunktet
+1. Installere Java runtime environment (JRE)
+2. Installere Java Cryptography Extension (JCE)
+3. Opprette en bruker til Altinn formidlingstjeneste
 4. Opprette en Java Key Store (JKS) som inneholder virksomhetssertifikatet
-5. Laste opp virksomhetssertifikatet til _adresseregisteret_
+5. Laste opp public virksomhetssertifikatet til virksomhetssertifikatserveren
+6. Klargjøre og laste ned Deploy Manager
+7. Sette opp miljøet til Integrasjonspunktet
+8. Starte Deploy Manager
+9. Verifisere at alt er oppe og snurrer
 
 ## Dette trenger du å finne ut av
 Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
@@ -11,12 +15,12 @@ Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
 1. Url til arkivsystemet
 2. Arkivsystem type
 3. Organisasjonsnummeret til virksomheten
-4. Brukernavn til Altinn formidlingstjeneste
-5. Passord til Altinn formidlingstjeneste
-6. Java Keystore lokasjon (filen hvor sertifikatene ligger. _F. eks. crt/mykeystore.jks_)
-7. Java Keystore passord (passordet for å lese sertifikatene)
-8. Java Keystore nøkkelord (brukes for å finne riktig sertifikat i keystore)
-9. Hvilken port integrasjonspunktet kan bruke
+4. Brukernavn og passord til Altinn formidlingstjeneste
+5. Java Keystore lokasjon (filen hvor sertifikatene ligger. _F. eks. crt/mykeystore.jks_)
+6. Java Keystore passord (passordet for å lese sertifikatene)
+7. Java Keystore nøkkelord (brukes for å finne riktig sertifikat i keystore)
+8. Hvilken port Integrasjonspunktet kan bruke
+9. Hvilken port Deploy Manageren kan bruke
 
 I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følgende konfigureres:
 
