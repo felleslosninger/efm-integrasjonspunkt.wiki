@@ -36,8 +36,8 @@ Last ned deployment manager og start den. Deployment manager vil finne siste ver
 
 Konfigurer ditt arkivsystem til å sende meldinger til integrasjonspunktet.
 
-## Slik konfigurerer du integrasjonspunktet
-Åpne _integrasjonspunkt-local.properties_. Hvis filen ikke finnes må du opprette den. Den skal ligge i mappen man starter Integrasjonspunktet fra.
+## Slik konfigurerer du Integrasjonspunktet
+Konfigurasjonsinstillingene legges to steder. Sensitiv informasjon skal ligge i _integrasjonspunkt-local.properties_, mens innstillinger legges i _data/monitoringApps.json_.
 
 Legg inn det du fant ut ovenfor på følgende sett
 
@@ -55,10 +55,11 @@ Legg inn det du fant ut ovenfor på følgende sett
 * A2. **msh.userName**= _det du fant ut på punkt A2_
 * A3. **msh.password**= _det du fant ut på punkt A3_
 
-## Dersom du ønsker overvåking
-For at integrasjonspunktet skal kunne overvåkes må følgende parametre også settes i _integrasjonspunkt-local.properties_
+## Dersom du ønsker at Integrasjonspunktet skal overvåkes sentralt
+Sentral overvåking innebærer at status samt en del statistikk sendes sentralt. Man vil tidligere få melding om feil, og man kan i enkelte tilfeller rette feilen før den påvirker produksjonen (før en feilet melding blir savnet).
 
-1. spring.boot.admin.url = _url til monitoreringsappen_
-2. spring.boot.admin.client.name = _navn i monitoreringsappen_
-3. spring.boot.admin.autoDeregistration = _angir om appen skal kunne melde seg ut automatisk_
-4. spring.boot.admin.client.serviceUrl = _må være samme som **server.port**_
+**Parametre for aktivering av sentral overvåking**
+1. spring.boot.admin.url
+2. spring.boot.admin.client.name
+3. spring.boot.admin.autoDeregistration
+4. spring.boot.admin.client.serviceUrl
