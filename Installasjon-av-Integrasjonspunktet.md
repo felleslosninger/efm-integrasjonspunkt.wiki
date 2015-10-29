@@ -36,7 +36,7 @@ Verifiser at Java er installert. Må være minst versjon 1.7.0
 ```
 java -version
 ```
-Dersom Java ikke er installert, eller versjonen er for gammel, kan den lastes ned [her](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
+Dersom Java ikke er installert, eller versjonen er for gammel, [må den lastes ned](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html) og installeres.
 
 # Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
