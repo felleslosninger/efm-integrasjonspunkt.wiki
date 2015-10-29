@@ -18,7 +18,7 @@ Testdata
 <a name="applikasjoner">
 ### Applikasjoner
 
-##### Test-server IP-adresse: 10.243.200.51 (Integrasjonstest-miif.difi.local)
+##### Test-server IP-adresse: Integrasjonstest-miif.difi.local
 
 | Applikasjon               | Port | URL            | Annet |Virksomhet|
 |---------------------------|------|----------------|-------|----------|
