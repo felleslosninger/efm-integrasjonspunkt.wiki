@@ -48,6 +48,12 @@ $ ./start-adresseregister.sh
 
 Start-scriptet bygger Adresseregisteret (kun dersom jar-filen mangler), bygger et Docker-image og starter den og til slutt legger scriptet inn automatisk to standard sertifikater (de samme som er forklart i installasjonsguiden).
 
+
+**Staging server**
+
+ip: 10.243.220.94
+
+
 **Nexus**
 Nexus Open Source er installert på Deploy Manager. Formålet med serveren er å teste nedlasting og restart som foretas av Deploy Manager.
 
