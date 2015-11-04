@@ -45,13 +45,13 @@ Det er ikke noen enkel måte å sjekke om Java Cryptography Extension er install
 
 ##Opprette en bruker til Altinn formidlingstjeneste
 
+##Sette opp sertifikat i Java Key Store (JKS)
+Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokasjonen for sertifikatet, samt brukernavn og passord. Denne informasjonen er nødvendig for punkt #5 i "[Dette trenger du å finne ut av](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#dette-trenger-du-%C3%A5-finne-ut-av)".
+
 # Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
 
 Konfigurer ditt arkivsystem til å sende meldinger til integrasjonspunktet.
-
-##Sette opp sertifikat i Java Key Store (JKS)
-Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokasjonen for sertifikatet, samt brukernavn og passord. Denne informasjonen er nødvendig for punkt #5 i "[Dette trenger du å finne ut av](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#dette-trenger-du-%C3%A5-finne-ut-av)".
 
 ## Slik konfigurerer du Integrasjonspunktet
 Konfigurasjonsinstillingene legges to steder. Sensitiv informasjon skal ligge i _integrasjonspunkt-local.properties_, mens innstillinger legges i _data/monitoringApps.json_.
