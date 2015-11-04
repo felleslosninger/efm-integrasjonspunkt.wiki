@@ -60,6 +60,9 @@ Konfigurasjonen av integrasjonspunktet settes opp i integrasjonspunkt-local.prop
 Hvordan man setter opp [integrasjonspunkt-local.properties finner du her](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Konfigurasjon-av-integrasjonspunkt)
 Hvordan man setter opp [monitorApps.json finner du her](https://github.com/difi/difi-deploy-manager/wiki/Struktur-p%C3%A5-monitorApps.json)
 
+###8. Starte Deploy Manager
+[Starte Deploy Manager finner du her](https://github.com/difi/difi-deploy-manager/wiki/Difi-Deploy-Manager#installasjonstart)
+
 #Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
 
