@@ -5,7 +5,7 @@
 4. [Sette opp sertifikat i Java Key Store (JKS)](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#4-sette-opp-sertifikat-i-java-key-store-jks)
 5. [Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#5-laste-opp-public-virksomhetssertifikat-til-virksomhetssertifikatserveren)
 6. [Laste ned og klargjøre Deploy Manager](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#6-laste-ned-og-klargj%C3%B8re-deploy-manager)
-7. Sette opp miljøet til Integrasjonspunktet
+7. [Sette opp miljøet til Integrasjonspunktet](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#7-sette-opp-milj%C3%B8et-til-integrasjonspunktet)
 8. Starte Deploy Manager
 9. Verifisere at alt er oppe og snurrer
 
@@ -56,7 +56,9 @@ Sertifikatet kan lastes opp til [staging-/demo-server her](http://beta-meldingsu
 Installering og oppsett av Deploy Manager er beskrevet i [installasjonsguiden](https://github.com/difi/difi-deploy-manager/wiki/Difi-Deploy-Manager).
 
 ###7. Sette opp miljøet til Integrasjonspunktet
-
+Konfigurasjonen av integrasjonspunktet settes opp i integrasjonspunkt-local.properties og monitorApps.json. 
+Hvordan man setter opp [integrasjonspunkt-local.properties finner du her](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Konfigurasjon-av-integrasjonspunkt)
+Hvordan man setter opp [monitorApps.json finner du her](https://github.com/difi/difi-deploy-manager/wiki/Struktur-p%C3%A5-monitorApps.json)
 
 #Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
