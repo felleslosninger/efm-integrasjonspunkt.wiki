@@ -4,7 +4,7 @@
 3. [Opprette en bruker til Altinn formidlingstjeneste](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#3-opprette-en-bruker-til-altinn-formidlingstjeneste)
 4. [Sette opp sertifikat i Java Key Store (JKS)](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#4-sette-opp-sertifikat-i-java-key-store-jks)
 5. [Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#5-laste-opp-public-virksomhetssertifikat-til-virksomhetssertifikatserveren)
-6. Klargjøre og laste ned Deploy Manager
+6. Laste ned og klargjøre Deploy Manager
 7. Sette opp miljøet til Integrasjonspunktet
 8. Starte Deploy Manager
 9. Verifisere at alt er oppe og snurrer
@@ -51,6 +51,9 @@ Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokas
 
 ##5. Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren
 Sertifikatet kan lastes opp til [staging-/demo-server her](http://10.243.220.94:9998), og [test-serveren vil du finne her](http://integrasjonstest-miif.difi.local:9998).
+
+##6. Laste ned og klargjøre Deploy Manager
+Installering og oppsett av Deploy Manager er beskrevet i [installasjonsguiden](https://github.com/difi/difi-deploy-manager/wiki/Difi-Deploy-Manager).
 
 #Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
