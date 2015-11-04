@@ -6,7 +6,7 @@
 5. [Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#5-laste-opp-public-virksomhetssertifikat-til-virksomhetssertifikatserveren)
 6. [Laste ned og klargjøre Deploy Manager](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#6-laste-ned-og-klargj%C3%B8re-deploy-manager)
 7. [Sette opp miljøet til Integrasjonspunktet](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#7-sette-opp-milj%C3%B8et-til-integrasjonspunktet)
-8. Starte Deploy Manager
+8. [Starte Deploy Manager](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#8-starte-deploy-manager)
 9. Verifisere at alt er oppe og snurrer
 
 ### Dette trenger du å finne ut av
@@ -61,7 +61,12 @@ Hvordan man setter opp [integrasjonspunkt-local.properties finner du her](https:
 Hvordan man setter opp [monitorApps.json finner du her](https://github.com/difi/difi-deploy-manager/wiki/Struktur-p%C3%A5-monitorApps.json)
 
 ###8. Starte Deploy Manager
-[Starte Deploy Manager finner du her](https://github.com/difi/difi-deploy-manager/wiki/Difi-Deploy-Manager#installasjonstart)
+[Hvordan man starter Deploy Manager finner du her](https://github.com/difi/difi-deploy-manager/wiki/Difi-Deploy-Manager#installasjonstart)
+
+###9. Verifisere at alt er oppe og snurrer
+Etter at Deploy Manageren er startet, vil den hente siste versjon av Integrasjonspunktet og starte det. Dette kan ta et par minutter, så det vil være en fin anledning å hente seg en kaffekopp mens man venter.
+
+Når Integrasjonspunktet er klart, kan du åpne en nettleser og taste ```http://localhost:9000/api/running```. Da vil du få en oversikt over applikasjoner som Deploy Manager kjører. ```http://localhost:<port-til-integrasjonspunkt>/noarkExchange?wsdl``` skal gi response i form av en wsdl når Integrasjonspunktet har startet.
 
 #Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
