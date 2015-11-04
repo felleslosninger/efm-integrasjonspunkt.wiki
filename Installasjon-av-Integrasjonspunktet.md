@@ -4,7 +4,7 @@
 3. [Opprette en bruker til Altinn formidlingstjeneste](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#3-opprette-en-bruker-til-altinn-formidlingstjeneste)
 4. [Sette opp sertifikat i Java Key Store (JKS)](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#4-sette-opp-sertifikat-i-java-key-store-jks)
 5. [Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#5-laste-opp-public-virksomhetssertifikat-til-virksomhetssertifikatserveren)
-6. Laste ned og klargjøre Deploy Manager
+6. [Laste ned og klargjøre Deploy Manager](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#6-laste-ned-og-klargj%C3%B8re-deploy-manager)
 7. Sette opp miljøet til Integrasjonspunktet
 8. Starte Deploy Manager
 9. Verifisere at alt er oppe og snurrer
@@ -31,14 +31,14 @@ I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følge
 ### Kan din organisasjon forvalte et integrasjonspunkt?
 Integrasjonspunktet er designet slik at den krever minimalt med forvaltning fra virksomheten. Likevel må man ta stilling til om driftsorganisasjonen klarer eller ønsker å forvalte integrasjonspunktet.
 
-##1. Installere Java runtime environment (JRE)
+###1. Installere Java runtime environment (JRE)
 Verifiser at Java er installert. Må være minst versjon 1.7.0
 ```
 java -version
 ```
 Dersom Java ikke er installert, eller versjonen er for gammel, [må den lastes ned](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html) og installeres.
 
-##2. Installere Java Cryptography Extension (JCE)
+###2. Installere Java Cryptography Extension (JCE)
 Dersom det er en ny versjon av Java, så my JCE installeres. Last ned JCE fra [Oracles sider](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html).
 
 Det er ikke noen enkel måte å sjekke om Java Cryptography Extension er installert. Ofte kan det enkleste være å bare laste ned og installere JCE, men om du ønsker å sjekke, kan du gå til mappen ```$JAVA_HOME/jre/lib/security``` og sjekke om filene ```US_export_policy.jar``` og ```local_policy.jar``` har nyere dato enn øvrige filer. Hvis datoen er lik, må du installere JCE.
