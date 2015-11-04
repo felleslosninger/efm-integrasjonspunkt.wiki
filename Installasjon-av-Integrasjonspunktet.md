@@ -44,7 +44,7 @@ Dersom det er en ny versjon av Java, så my JCE installeres. Last ned JCE fra [O
 Det er ikke noen enkel måte å sjekke om Java Cryptography Extension er installert. Ofte kan det enkleste være å bare laste ned og installere JCE, men om du ønsker å sjekke, kan du gå til mappen ```$JAVA_HOME/jre/lib/security``` og sjekke om filene ```US_export_policy.jar``` og ```local_policy.jar``` har nyere dato enn øvrige filer. Hvis datoen er lik, må du installere JCE.
 
 ##Opprette en bruker til Altinn formidlingstjeneste
-_prosess for oppretting av brukere til Altinn Formidlingstjeneste er under arbeid_
+_Prosessen for oppretting av brukere til Altinn Formidlingstjeneste er under arbeid_
 
 ##Sette opp sertifikat i Java Key Store (JKS)
 Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokasjonen for sertifikatet, samt brukernavn og passord. Denne informasjonen er nødvendig for punkt #5 i "[Dette trenger du å finne ut av](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#dette-trenger-du-%C3%A5-finne-ut-av)".
