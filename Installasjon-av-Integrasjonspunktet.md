@@ -50,6 +50,9 @@ Last ned deployment manager og start den. Deployment manager vil finne siste ver
 
 Konfigurer ditt arkivsystem til å sende meldinger til integrasjonspunktet.
 
+##Sette opp sertifikat i Java Key Store (JKS)
+Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokasjonen for sertifikatet, samt brukernavn og passord. Denne informasjonen er nødvendig for punkt #5 i 
+
 ## Slik konfigurerer du Integrasjonspunktet
 Konfigurasjonsinstillingene legges to steder. Sensitiv informasjon skal ligge i _integrasjonspunkt-local.properties_, mens innstillinger legges i _data/monitoringApps.json_.
 
