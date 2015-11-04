@@ -3,7 +3,7 @@
 2. [Installere Java Cryptography Extension (JCE)](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#2-installere-java-cryptography-extension-jce)
 3. [Opprette en bruker til Altinn formidlingstjeneste](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#3-opprette-en-bruker-til-altinn-formidlingstjeneste)
 4. [Sette opp sertifikat i Java Key Store (JKS)](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#4-sette-opp-sertifikat-i-java-key-store-jks)
-5. Laste opp public virksomhetssertifikatet til virksomhetssertifikatserveren
+5. Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren
 6. Klargjøre og laste ned Deploy Manager
 7. Sette opp miljøet til Integrasjonspunktet
 8. Starte Deploy Manager
@@ -49,7 +49,10 @@ _Prosessen for oppretting av brukere til Altinn Formidlingstjeneste er under arb
 ##4. Sette opp sertifikat i Java Key Store (JKS)
 Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokasjonen for sertifikatet, samt brukernavn og passord. Denne informasjonen er nødvendig for punkt #5 i "[Dette trenger du å finne ut av](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#dette-trenger-du-%C3%A5-finne-ut-av)".
 
-#5. Installere integrasjonspunktet
+##5. Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren
+Sertifikatet kan lastes opp til [staging-/demo-server her](), og [test-serveren vil du finne her()].
+
+#Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
 
 Konfigurer ditt arkivsystem til å sende meldinger til integrasjonspunktet.
