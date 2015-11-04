@@ -17,7 +17,7 @@ Konfigurasjon leses fra fire kilder;
 |keystorelocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet | Java VM arg|
 |privatekeypassword | passord for privatnøkkel | Java VM arg|
 |noarksystem.endpointURL|endepunkt til Sak/arkivløsning sin NOARK webtjeneste| integrasjonspunkt.properties |
-|adresseregister.endPointURL | URL til endepunkt for adresseregister eks (http://10.243.200.51:9999/) |integrasjonspunkt.properties|
+|adresseregister.endPointURL | URL til endepunkt for adresseregister eks (http://http://integrasjonstest-miif.difi.local:9999/) |integrasjonspunkt.properties|
 |altinn.streamingservice.url | URL til endepunkt for nedlasting i Altinn |integrasjonspunkt.properties|
 |altinn.brokerservice.url | URL til endepunkt for medlingsutveksling i Altinn |integrasjonspunkt.properties|
 |altinn.username | teknisk bruker for medlingsutveksling i Altinn |integrasjonspunkt.properties|
