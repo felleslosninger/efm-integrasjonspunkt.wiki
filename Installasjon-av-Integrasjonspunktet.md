@@ -31,25 +31,25 @@ I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følge
 ### Kan din organisasjon forvalte et integrasjonspunkt?
 Integrasjonspunktet er designet slik at den krever minimalt med forvaltning fra virksomheten. Likevel må man ta stilling til om driftsorganisasjonen klarer eller ønsker å forvalte integrasjonspunktet.
 
-##Installere Java runtime environment (JRE)
+##1. Installere Java runtime environment (JRE)
 Verifiser at Java er installert. Må være minst versjon 1.7.0
 ```
 java -version
 ```
 Dersom Java ikke er installert, eller versjonen er for gammel, [må den lastes ned](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html) og installeres.
 
-##Installere Java Cryptography Extension (JCE)
+##2. Installere Java Cryptography Extension (JCE)
 Dersom det er en ny versjon av Java, så my JCE installeres. Last ned JCE fra [Oracles sider](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html).
 
 Det er ikke noen enkel måte å sjekke om Java Cryptography Extension er installert. Ofte kan det enkleste være å bare laste ned og installere JCE, men om du ønsker å sjekke, kan du gå til mappen ```$JAVA_HOME/jre/lib/security``` og sjekke om filene ```US_export_policy.jar``` og ```local_policy.jar``` har nyere dato enn øvrige filer. Hvis datoen er lik, må du installere JCE.
 
-##Opprette en bruker til Altinn formidlingstjeneste
+##3. Opprette en bruker til Altinn formidlingstjeneste
 _Prosessen for oppretting av brukere til Altinn Formidlingstjeneste er under arbeid_
 
-##Sette opp sertifikat i Java Key Store (JKS)
+##4. Sette opp sertifikat i Java Key Store (JKS)
 Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokasjonen for sertifikatet, samt brukernavn og passord. Denne informasjonen er nødvendig for punkt #5 i "[Dette trenger du å finne ut av](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#dette-trenger-du-%C3%A5-finne-ut-av)".
 
-# Installere integrasjonspunktet
+#5. Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
 
 Konfigurer ditt arkivsystem til å sende meldinger til integrasjonspunktet.
