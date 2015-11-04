@@ -43,16 +43,16 @@ Dersom det er en ny versjon av Java, så my JCE installeres. Last ned JCE fra [O
 
 Det er ikke noen enkel måte å sjekke om Java Cryptography Extension er installert. Ofte kan det enkleste være å bare laste ned og installere JCE, men om du ønsker å sjekke, kan du gå til mappen ```$JAVA_HOME/jre/lib/security``` og sjekke om filene ```US_export_policy.jar``` og ```local_policy.jar``` har nyere dato enn øvrige filer. Hvis datoen er lik, må du installere JCE.
 
-##3. Opprette en bruker til Altinn formidlingstjeneste
+###3. Opprette en bruker til Altinn formidlingstjeneste
 _Prosessen for oppretting av brukere til Altinn Formidlingstjeneste er under arbeid_
 
-##4. Sette opp sertifikat i Java Key Store (JKS)
+###4. Sette opp sertifikat i Java Key Store (JKS)
 Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokasjonen for sertifikatet, samt brukernavn og passord. Denne informasjonen er nødvendig for punkt #5 i "[Dette trenger du å finne ut av](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#dette-trenger-du-%C3%A5-finne-ut-av)".
 
-##5. Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren
+###5. Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren
 Sertifikatet kan lastes opp til [staging-/demo-server her](http://10.243.220.94:9998), og [test-serveren vil du finne her](http://integrasjonstest-miif.difi.local:9998).
 
-##6. Laste ned og klargjøre Deploy Manager
+####6. Laste ned og klargjøre Deploy Manager
 Installering og oppsett av Deploy Manager er beskrevet i [installasjonsguiden](https://github.com/difi/difi-deploy-manager/wiki/Difi-Deploy-Manager).
 
 #Installere integrasjonspunktet
