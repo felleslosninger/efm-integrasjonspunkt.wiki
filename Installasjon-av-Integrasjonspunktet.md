@@ -50,10 +50,13 @@ _Prosessen for oppretting av brukere til Altinn Formidlingstjeneste er under arb
 Når du har fått sertifikatet, må det legges inn på maskinen. Noter deg lokasjonen for sertifikatet, samt brukernavn og passord. Denne informasjonen er nødvendig for punkt #5 i "[Dette trenger du å finne ut av](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#dette-trenger-du-%C3%A5-finne-ut-av)".
 
 ###5. Laste opp public virksomhetssertifikat til virksomhetssertifikatserveren
-Sertifikatet kan lastes opp til [staging-/demo-server her](http://10.243.220.94:9998), og [test-serveren vil du finne her](http://integrasjonstest-miif.difi.local:9998).
+Sertifikatet kan lastes opp til [staging-/demo-server her](http://beta-meldingsutveksling.difi.no:9998), og [test-serveren vil du finne her](http://integrasjonstest-miif.difi.local:9998).
 
-####6. Laste ned og klargjøre Deploy Manager
+###6. Laste ned og klargjøre Deploy Manager
 Installering og oppsett av Deploy Manager er beskrevet i [installasjonsguiden](https://github.com/difi/difi-deploy-manager/wiki/Difi-Deploy-Manager).
+
+###7. Sette opp miljøet til Integrasjonspunktet
+
 
 #Installere integrasjonspunktet
 Last ned deployment manager og start den. Deployment manager vil finne siste versjon av integrasjonspunktet, laste den ned og starte den.
