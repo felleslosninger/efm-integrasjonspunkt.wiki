@@ -100,3 +100,10 @@ Sentral overvåking innebærer at status samt en del statistikk sendes sentralt.
 2. spring.boot.admin.client.name
 3. spring.boot.admin.autoDeregistration
 4. spring.boot.admin.client.serviceUrl
+
+## Feilsøking
+Dersom du får feilmeldingen av typen
+`javax.xml.ws.WebServiceException: Failed to access the WSDL at: https://at06.altinn.basefarm.net/ServiceEngineExternal/BrokerServiceExternalBasic.svc?wsdl. It failed with: 
+    sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target.`
+
+Må sertifikates installeres i JKS fila _cacerts_ som ligger i _$JAVA_HOME/jre/lib/security_. For dette formålet kan du bruke verktøyet **Portecle** etter guiden [Connecting to ssl services](https://confluence.atlassian.com/jira/connecting-to-ssl-services-117455.html). Da tar man inspect SSL certificate mot URL i feilmeldingen. I eksempelet over er det at06.altinn.basefarm.net
