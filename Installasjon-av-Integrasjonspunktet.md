@@ -25,7 +25,7 @@ Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
 I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følgende konfigureres:
 
 * A. URL til MSH
-* B. Brukernavntil MSH
+* B. Brukernavn til MSH
 * C. Passord til MSH
 
 ### Kan din organisasjon forvalte et integrasjonspunkt?
