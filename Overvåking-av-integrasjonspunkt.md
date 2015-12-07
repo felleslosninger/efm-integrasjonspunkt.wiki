@@ -4,6 +4,7 @@ På testserveren har vi klonet prosjektet [docker-elk på mhoel](https://github.
 
 Docker ELK stack startes med `docker-compose` kommandoen:
 * `docker-compose -f docker-logstash-forwarder.yml up -d`
+
 Tilsvarende for å stoppe ELK stack:
 * `docker-compose -f docker-logstash-forwarder.yml down`
 
