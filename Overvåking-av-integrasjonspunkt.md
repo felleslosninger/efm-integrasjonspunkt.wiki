@@ -18,3 +18,12 @@ Gå inn i `/home/miif/docker-elk.`slett docker-compose i mappa /home/miif/bin/.
 
 Finn en versjon du ønsker å installere: [Docker compose releases](https://github.com/docker/compose/releases). Bytt ut _{versjon}_ med versjon du ønsker kjør kommandoen: `curl -L https://github.com/docker/compose/releases/download/{versjon}/docker-compose-`uname -s`-`uname -m` > /home/miif/bin/docker-compose`
 og `chmod a+x /home/miif/bin/docker-compose`.
+
+### Kibana
+For å få glede av overvåking bør man sette seg inn i Kibana. Kibana er konfigurert til å kjøre på port 5601.
+
+### Elastic search
+Elastic search er databasen hvor alle logger lagres. Denne er tilgjengelig på port 9200.
+
+### Logstash
+Logstash er tjenesten som tar i mot logger og "masserer" de før de lagres i Elastic search. Logstash tcp plugin kjører på TCP port 8300. Man peker typisk da en Logback tcp appender mot serveren på denne porten.
