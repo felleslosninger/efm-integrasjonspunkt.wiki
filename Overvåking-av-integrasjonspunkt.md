@@ -18,7 +18,7 @@ Gå inn i `/home/miif/docker-elk.`slett docker-compose i mappa /home/miif/bin/.
 
 Finn en versjon du ønsker å installere: [Docker compose releases](https://github.com/docker/compose/releases). Bytt ut _{versjon}_ med versjon du ønsker kjør kommandoen: 
     
-    `curl -L https://github.com/docker/compose/releases/download/{versjon}/docker-compose-`uname -s`-`uname -m` > /home/miif/bin/docker-compose`
+    curl -L https://github.com/docker/compose/releases/download/{versjon}/docker-compose-`uname -s`-`uname -m` > /home/miif/bin/docker-compose
 og `chmod a+x /home/miif/bin/docker-compose`.
 
 ### Kibana
