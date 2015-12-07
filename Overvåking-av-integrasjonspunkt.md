@@ -6,7 +6,7 @@ Docker ELK stack startes med `docker-compose` kommandoen:
 * `docker-compose -f docker-logstash-forwarder.yml up -d`
 
 Tilsvarende for å stoppe ELK stack:
-* `docker-compose -f docker-logstash-forwarder.yml down`
+* `docker-compose -f docker-logstash-forwarder.yml stop`
 
 Hvis du ønsker å endre porter kan du gjøre det i docker-logstash-forwarder.yml.
 
