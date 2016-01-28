@@ -13,15 +13,20 @@ application.properties og integrasjonspunkt properties kan kun endres programati
 
 ##Integrasjonspunktets parametere 
 
-|parameter|betydning|kategori|verdi|
+|parameter|betydning|kategori|
 |---|---|----|---|
 |privatekeyalias | alias for privatnøkkelen i oppgitt keystore | Java VM arg|
 |keystorelocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet | Java VM arg|
 |privatekeypassword | passord for privatnøkkel | Java VM arg|
-|server.port| porten integrasjonspunktet skal startes opp på |
+|server.port| porten integrasjonspunktet skal startes opp på | Java VM arg|
+|spring.profiles.active|Miljø/server. Kan settes til dev, itest, systest, staging og prod| Java VM arg|
+|orgnumber|Organisasjonsnummer| Java VM arg|
 |noarksystem.endpointURL|endepunkt til Sak/arkivløsning sin NOARK webtjeneste| integrasjonspunkt.properties |
-|adresseregister.endPointURL | URL til endepunkt for adresseregister eks (http://integrasjonstest-miif.difi.local:9999/) |integrasjonspunkt.properties|
-|altinn.streamingservice.url | URL til endepunkt for nedlasting i Altinn |integrasjonspunkt.properties|
-|altinn.brokerservice.url | URL til endepunkt for medlingsutveksling i Altinn |integrasjonspunkt.properties|
+|noarksystem.type|Type noark-tjeneste, for eksempel ePhorte| integrasjonspunkt.properties|
 |altinn.username | teknisk bruker for medlingsutveksling i Altinn |integrasjonspunkt.properties|
 |altinn.password | passord for teknisk bruker for medlingsutveksling i Altinn |integrasjonspunkt.properties|
+
+##Setting av miljø
+Det finnes flere properties som settes vha miljø. Disse ligger i ´´´application-{miljø}.properties´´´ og ´´´integrasjonspunkt-{miljø}.properties´´´ hvor {miljø} er navnet på miljøet.
+
+Miljøet settes
