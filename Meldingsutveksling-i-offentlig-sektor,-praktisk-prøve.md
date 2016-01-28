@@ -1,16 +1,12 @@
-Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hvordan kan kommer i gang med utvikling. Tegningen under viser hvilke komponenter som er i bruk i en ende-til ende overføring av dokument. Alle prosessene kjøres typisk på lokal utviklingsmaskin, med unntak  NOARK-system "simulator". 
+Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hvordan kan kommer i gang med utvikling. 
 
-![](https://raw.githubusercontent.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/master/documetation/models/Images/utviklingsmiljo.png?token=AAhiUAh6_P-KH-Swjxweij0esMDFMgatks5U2ebjwA%3D%3D)
+##Installasjon
+- Klon dette prosjektet fra GitHub
+- Installer Java Cryptography Extention
+- Klon og bygg prosjektet [virksert](https://github.com/difi/certvalidator)
+- Klon og bygg prosjektet [Associated Signature Container](https://github.com/difi/asic)
+- Bygg prosjektet med ```maven clean install```
 
-##known issues 
-
-* Koden bruker DIFI sitt bibliotek for validering av virksomhetssertifkater - og testsertifikater laget av modulen. Det er verdt å legge merke til at integrasjonspunktet gjør kjedevalidering, utløpsdato-og oid -validering, men ikke revokasjon (CLR eller OSCP)   
-
-* For å bygge løsningen må du selv konfigurere lokal settings.xml i maven og legge til et "repository" for difi-interne prosjekter. Integrasjonspunktet avhenger av modulene oxalis-outbound og virksomhetssertifikatvalidator. Som en workaround er det mulig å klone modulene fra github - og bygge de selv. 
-
-* All kode som håndterer kvitteringer er å anse som lite prod-klart, og vil ikke fungere bra under last. Årsaken er avhengighet til underliggende filsystem ved generering av kvittering. 
-
-* Prosjektet har ikke prioritert å strømlinjeforme Maven konfigurasjonen og pomer. Det er for eksempel mange avhengigheter til versjon 1.0-SNAPSHOT - istedet for å bruke en maven variabel fra parent. 
 
 
 ## Oxalis og virksomhetssertifikatvalidator
@@ -40,8 +36,6 @@ Implementasjonen er basert på JAX-WS versjon 2.2 som er en del av Java EE7. Pro
 I et typisk utviklingsmiljø vil man sette opp to integrasjonspunkt (se tegning) - ett for avsender og etter for mottaker. Disse må konfigureres med korrekt Virksomhetssertifikat, og må kjøre på ulike porter. 
 
 > Start to av disse 
-
-
 
 > java -jar -Dprivatekeyalias=987464291 -Dkeystorelocation=src/main/resources/test-certificates.jks -Dprivatekeypassword=changeit target/integrasjonspunkt-1.0-SNAPSHOT.jar no.difi.meldingsutveksling.IntegrasjonspunktApplication --spring.profiles.active=dev
 
