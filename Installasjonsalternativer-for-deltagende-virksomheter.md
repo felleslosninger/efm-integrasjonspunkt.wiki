@@ -18,21 +18,6 @@ Ulemper
 
 * DIFI har ikke kontroll over miljøet rundt integrasjonspunktet. Egenskaper som Javaversjon, versjon og type av operativsystem, hvor mye minne Javaprosessen får tildelt og strategi andre Java VM parametere blir overlatt til organisasjonens driftsavdeling. Dette kan føre til ikke optimal drift.
 
-# Docker 
-
-Hvis virksomheten allerede benytter Docker, eller foretrekker en containermodell for drift av integrasjonspunktet kan DIFI levere et Docker Image for integrasjonspunktet via docker hub (https://hub.docker.com/) 
-
-Fordeler
-
-* Deployment manager kan oppgraderes ved å installere nytt docker image
-* DIFI har kontroll på miljøet rundt integrasjonspunktet.   
-
-Ulemper
-
-* Per 11. August 2015 er ikke Docker like godt støttet i Windows som på Javaplattform. 
-* Organisasjonen må ha kunnskap om drift av Docker
-* **Løser ikke utfordringen med automatisk oppdateringer**
-
 # Drift i Java Enterprise Edition container
 
 Hvis virksomheten allerede har et etablert et Java Enterprise Edition basert driftsmiljø (Webshphere, Weblogic, JBoss, Tomcat osv) kan integrasjonspunktet installeres som en WAR fil i dette miljøet. Den lokale driftsorganisasjonen er da ansvarlig for å oppgradere integrasjonspunktet.
