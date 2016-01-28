@@ -51,7 +51,7 @@ Start-scriptet bygger Adresseregisteret (kun dersom jar-filen mangler), bygger e
 
 **Staging server**
 
-ip: 10.243.220.94
+ip: https://beta-meldingsutveksling.difi.no
 
 
 **Nexus**
