@@ -1,4 +1,5 @@
 ### Continous integration for integrasjonspunkt
-Jenkins sjekker github for endringer ved jevne mellomrom. Ny versjon av integrasjonspunktet bygges og legges ut på test-server i docker containere. 
+Prosessen for release av ny versjon er tilsvarende på iTest og sysTest.
+- Jenkins sjekker GitHub for endringer ved jevne mellomrom. Ny versjon av integrasjonspunktet bygges og legges ut på Nexus på serveren.
+- Deploy Manager henter ny versjon fra Nexus, laster ned og restarter integrasjonspunktet med den nye versjonen.
 
-![](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/blob/fc1465bad867af047677d52b88a832eaaede6b16/documetation/models/Images/cd-sekvensediagram.png?raw=true)
