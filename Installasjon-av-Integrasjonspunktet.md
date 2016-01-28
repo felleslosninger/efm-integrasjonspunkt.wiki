@@ -20,7 +20,7 @@ Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
 6. Java Keystore passord (passordet for å lese sertifikatene)
 7. Java Keystore nøkkelord (brukes for å finne riktig sertifikat i keystore)
 8. Hvilken port Integrasjonspunktet kan bruke
-9. Hvilken port Deploy Manageren kan bruke
+9. Hvilken port Deploy Manageren kan bruke (default: 8087)
 
 I tilfelle mottaker ikke kan motta meldinger over integrasjonspunktet må følgende konfigureres:
 
