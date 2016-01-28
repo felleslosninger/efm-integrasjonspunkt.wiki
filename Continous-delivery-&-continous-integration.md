@@ -11,4 +11,4 @@
 Staging-serveren har ikke en egen Deploy Manager, men brukes til eksterne pilotvirksomheter hvor Deploy Manager er installert. Disse vil finne ut at ny versjon av Integrasonspunktet er sluppet, og laste ned og restarte automatisk.
 
 ####Prosess for release til produksjon
-_Produksjon skal laste ned fra Maven Central. Per skrivende stund, er man i pilotfasen, og har derfor ikke satt opp release mot Maven Central._
+_Produksjon skal laste ned fra Maven Central. Per skrivende stund er prosjektet i pilotfasen, og har derfor ikke satt opp release mot Maven Central._
