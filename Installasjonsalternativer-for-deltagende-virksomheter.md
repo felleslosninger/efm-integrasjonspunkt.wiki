@@ -18,6 +18,8 @@ Ulemper
 
 * DIFI har ikke kontroll over miljøet rundt integrasjonspunktet. Egenskaper som Javaversjon, versjon og type av operativsystem, hvor mye minne Javaprosessen får tildelt og strategi andre Java VM parametere blir overlatt til organisasjonens driftsavdeling. Dette kan føre til ikke optimal drift.
 
+For å avveie, har man ekstern logging til en sentralisert ELK-stack (Elastisearch, Logstash og Kibana), hvor man vil oppdage feil og avvik, og kan spore meldinger og hendelsesforløp.
+
 # Drift i Java Enterprise Edition container
 
 Hvis virksomheten allerede har et etablert et Java Enterprise Edition basert driftsmiljø (Webshphere, Weblogic, JBoss, Tomcat osv) kan integrasjonspunktet installeres som en WAR fil i dette miljøet. Den lokale driftsorganisasjonen er da ansvarlig for å oppgradere integrasjonspunktet.
