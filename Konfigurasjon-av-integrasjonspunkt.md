@@ -13,7 +13,7 @@ application.properties og integrasjonspunkt properties kan kun endres programati
 
 ##Integrasjonspunktets parametere 
 
-|parameter|betydning|kategori|
+|parameter|betydning|kategori|verdi|
 |---|---|----|---|
 |privatekeyalias | alias for privatnøkkelen i oppgitt keystore | Java VM arg|
 |keystorelocation | lokasjon på filsystemet der keystore med virksomhetssertifikat finnes. Absolutt path, eller relativ til der Java VM er startet | Java VM arg|
