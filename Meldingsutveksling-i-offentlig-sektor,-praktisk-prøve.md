@@ -6,6 +6,7 @@ Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hv
 - Klon og bygg prosjektet [virksert](https://github.com/difi/certvalidator)
 - Klon og bygg prosjektet [Associated Signature Container](https://github.com/difi/asic)
 - Bygg prosjektet med ```maven clean install```
+- Sett opp integrasjonspunkt-local.properties
 
 ## Oxalis og virksomhetssertifikatvalidator
 
