@@ -27,9 +27,9 @@ application.properties og integrasjonspunkt properties kan kun endres programati
 |altinn.password | passord for teknisk bruker for medlingsutveksling i Altinn |integrasjonspunkt.properties|
 
 ##Setting av miljø
-Det finnes flere properties som settes vha miljø. Disse ligger i ´´´application-{miljø}.properties´´´ og ```integrasjonspunkt-{miljø}.properties``` hvor {miljø} er navnet på miljøet.
+Det finnes flere properties som settes vha miljø. Disse ligger i ```application-{miljø}.properties``` og ```integrasjonspunkt-{miljø}.properties``` hvor {miljø} er navnet på miljøet.
 
-Miljøet settes ved hjelp av spring.profiles.active={miljø}. Gyldige verdier for {miljø} er:
+Miljøet settes ved hjelp av ```spring.profiles.active={miljø}```. Gyldige verdier for {miljø} er:
 - dev : developer's machine
 - itest : integrasjonstest
 - systest : systemtest
