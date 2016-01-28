@@ -2,12 +2,10 @@ Dette dokumentet beskriver det tekniske utviklingsmiljøet til prosjektet, og hv
 
 ##Installasjon
 - Klon dette prosjektet fra GitHub
-- Installer Java Cryptography Extention
+- Installer [Java Cryptography Extention](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Meldingsutveksling-i-offentlig-sektor,-praktisk-pr%C3%B8ve#ubegrenset-krypering)
 - Klon og bygg prosjektet [virksert](https://github.com/difi/certvalidator)
 - Klon og bygg prosjektet [Associated Signature Container](https://github.com/difi/asic)
 - Bygg prosjektet med ```maven clean install```
-
-
 
 ## Oxalis og virksomhetssertifikatvalidator
 
@@ -59,11 +57,6 @@ Fordi applikasjonen ikke ligger på rotnivå i repository må man gjøre et lite
 
 ## Konfigurasjon
 Integrasjonspunktet har en konfigurasjonsfil som brukes til å angi hvor saksbehandlingsystemet sin web-tjeneste for å motta dokumenter finnes. Dette er nødvendig for "mottaker", men siden integrasjonspunkt er symetriske skal alltid denne property filen være med.  
-
-`integrasjonspunkt.proeprties`
-noarksystem.endpointURL=http://muv-saksbehandling.herokuapp.com/noarkExchange
-
-Integrasjonspunktet leser også adresseregister.properties for å angi adressen til adresseregister.
 
 ## Adresseregister
 
