@@ -4,7 +4,8 @@ Diagrammet under viser alle deltagende komponenter
 
 ![](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/blob/master/documetation/models/Images/overview.png?raw=true)
 * _ELK-stack er ikke med i grafen_
-* Er monitorering med?
+* _Er monitorering med?_
+
 ## Bakgrunn
 
 Vi antar at nødvendig datakraft for integrasjonspunktet vil variere mye fra virksomhet til virksomhet. 
