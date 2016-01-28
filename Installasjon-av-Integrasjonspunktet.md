@@ -7,7 +7,7 @@
 6. [Laste ned og klargjøre Deploy Manager](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#6-laste-ned-og-klargj%C3%B8re-deploy-manager)
 7. [Sette opp miljøet til Integrasjonspunktet](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#7-sette-opp-milj%C3%B8et-til-integrasjonspunktet)
 8. [Starte Deploy Manager](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#8-starte-deploy-manager)
-9. Verifisere at alt er oppe og snurrer
+9. [Verifisere at alt er oppe og snurrer](https://github.com/difi/meldingsutveksling-mellom-offentlige-virksomheter/wiki/Installasjon-av-Integrasjonspunktet#9-verifisere-at-alt-er-oppe-og-snurrer)
 
 ### Dette trenger du å finne ut av
 Driftsalternativer. Kan din driftsorganisasjon forvalte integrasjonspunktet?
