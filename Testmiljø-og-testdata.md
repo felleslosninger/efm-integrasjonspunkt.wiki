@@ -7,8 +7,9 @@ Vi har to testservere og en stagingserver for QA.
 
 ##DNS og profiler
 Applikasjonen har fem profiler for å reflektere miljøet de skal gå mot.
-|Profil   |Miljø                                |DNS||
-|---------|-------------------------------------|---||
+
+|Profil   |Miljø                                |DNS|
+|---------|-------------------------------------|---|
 |dev      |Lokalt på utvikler-pc                |localhost||
 |iTest    |Server for integrasjonstest          |integrasjonstest-miif.difi.local||
 sysTest   |Server for systemtest                |test-meldingsutveksling-app01.difi.local||
