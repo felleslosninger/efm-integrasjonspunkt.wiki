@@ -1,40 +1,23 @@
 Testdata
 
+Vi har to testservere og en stagingserver for QA.
+- iTest (integrasjonstest)
+- sysTest (systemtest)
+- staging (QA, pilot og release candidates)
+
+##DNS og profiler
+Applikasjonen har fem profiler for å reflektere miljøet de skal gå mot.
+|Profil   |Miljø                                |DNS||
+|---------|-------------------------------------|---||
+|dev      |Lokalt på utvikler-pc                |localhost||
+|iTest    |Server for integrasjonstest          |integrasjonstest-miif.difi.local||
+sysTest   |Server for systemtest                |test-meldingsutveksling-app01.difi.local||
+staging   |Staging-server for pilot og RC-builds|beta-meldingsutveksling.difi.no||
+production|_<ikke satt ennå>_                   |<ikke satt ennå>||
+
+##Hva er installert på hvilke servere
 
 
-+ [Hvordan starter jeg tjenestene på Test-serveren](#drift)
-+ [Hva er URL'ene til tjenestene](#applikasjoner)
-+ [Dokumentasjon av Deploy Manager](https://github.com/difi/difi-deploy-manager/wiki)
-
-## Testdata
- 
-|organisasjon|orgnr|altinn brukernavn|altinn passord|
-|----|---|---|---|
-|Biristrand|910075918|2411|BAKKER2|
-|Lote|910077473|2422|ROBSTAD1|
-
-(in progress)
-
-<a name="applikasjoner">
-### Applikasjoner
-
-##### Test-server DNS: Integrasjonstest-miif.difi.local
-
-| Applikasjon               | Port | URL            | Annet |Virksomhet|
-|---------------------------|------|----------------|-------|----------|
-|Nexus (open source)        |8081  |                |See nexus documentation ||
-|Difi Integrasjonspunkt DM  |8097  |/noarkExchange  |Org.nr: 974720760 ||
-|                           |      |/receive        | ||
-|Difi Integrasjonspunkt 1   |8098  |/noarkExchange  |Org.nr: 910075918 | Biristrand|
-|                           |      |/receive        | ||
-|Difi Integrasjonspunkt 2   |8099  |/noarkExchange  |Org.nr: 910077473 | Lote|
-|                           |      |/receive        | ||
-|Monitoring                 |8090  |                |Spring Admin UI ||
-|Eureka                     |8761  |                | | |
-|Deploy Manager             |9000  |/api/running    |Info om apps som kjøres av DM ||
-|                           |      |/api/remotelist |Info om apps som skal administreres av DM ||
-|Virksomhetssertifikatserver|9998  |                |Virksomhetssertifikatvalidator server||
-|Adresseregister            |9999  |/certificates   | ||
 
 <a name="drift">
 ### Drift av Adresseregister og Integrasjonspunkt på test-serveren
