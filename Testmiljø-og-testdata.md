@@ -18,7 +18,7 @@ Testdata
 <a name="applikasjoner">
 ### Applikasjoner
 
-##### Test-server IP-adresse: Integrasjonstest-miif.difi.local
+##### Test-server DNS: Integrasjonstest-miif.difi.local
 
 | Applikasjon               | Port | URL            | Annet |Virksomhet|
 |---------------------------|------|----------------|-------|----------|
