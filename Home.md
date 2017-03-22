@@ -1,1 +1,1 @@
-Welcome to the meldingsutveksling-mellom-offentlige-virksomheter wiki!
+Welcome to the wiki!
